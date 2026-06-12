@@ -1,0 +1,16 @@
+product_id,product_name,category,stock_on_hand,reorder_level,inventory_value,inventory_status,lead_time_days,supplier
+P001,ApexBook 14,Laptops,13,18,665600,Reorder,12,Nova Systems
+P007,CoreX 16GB RAM,Components,13,28,40560,Reorder,4,Silicon Hub
+P010,Swift SSD 1TB,Storage,27,25,134190,Watch,13,DataForge
+P011,Swift SSD 2TB,Storage,31,25,273420,Watch,12,DataForge
+P009,PowerMax 650W,Components,38,28,159980,Watch,5,VoltEdge
+P005,TypePro Keyboard,Accessories,44,38,58080,Watch,8,PeriWorks
+P006,Vision HD Webcam,Accessories,48,38,88800,Watch,9,Vision Labs
+P004,Fusion Mouse,Accessories,53,38,32330,Watch,5,PeriWorks
+P012,Vault HDD 4TB,Storage,46,25,282440,Healthy,9,DataForge
+P013,LinkPro Router,Networking,67,22,196980,Healthy,4,NetAxis
+P014,MeshWave Duo,Networking,74,22,465460,Healthy,4,NetAxis
+P008,CoreX 32GB RAM,Components,83,28,463140,Healthy,10,Silicon Hub
+P002,ApexBook Pro,Laptops,88,18,5878400,Healthy,9,Nova Systems
+P003,WorkMate 15,Laptops,99,18,4375800,Healthy,14,Orbit Tech
+P015,SwitchHub 8P,Networking,103,22,254410,Healthy,3,NetAxis

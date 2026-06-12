@@ -1,0 +1,781 @@
+order_id,order_date,customer_id,region,channel,product_id,product_name,category,unit_price,unit_cost,quantity,discount_pct,stock_on_hand,reorder_level,lead_time_days,supplier
+ORD-00056,2025-10-29,CUST-0215,Telangana,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,2,0.03,116,38,10,Vision Labs
+ORD-00467,2025-10-26,CUST-0125,Telangana,Online,P014,MeshWave Duo,Networking,8999,6290,3,0.05,9,22,11,NetAxis
+ORD-00008,2025-10-09,CUST-0250,Karnataka,Retail,P010,Swift SSD 1TB,Storage,6999,4970,2,0.05,52,25,5,DataForge
+ORD-00631,2025-11-13,CUST-0247,Kerala,Retail,P005,TypePro Keyboard,Accessories,2499,1320,4,0.05,122,38,13,PeriWorks
+ORD-00588,2025-09-08,CUST-0182,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,4,0.05,28,28,8,Silicon Hub
+ORD-00523,2025-04-14,CUST-0162,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,6,0.0,8,28,9,Silicon Hub
+ORD-00049,2025-07-13,CUST-0148,Kerala,Online,P014,MeshWave Duo,Networking,8999,6290,6,0.03,113,22,9,NetAxis
+ORD-00579,2025-10-02,CUST-0262,Karnataka,Online,P015,SwitchHub 8P,Networking,3799,2470,4,0.08,64,22,10,NetAxis
+ORD-00717,2025-05-06,CUST-0012,Kerala,Retail,P003,WorkMate 15,Laptops,55999,44200,3,0.03,50,18,3,Orbit Tech
+ORD-00084,2025-10-23,CUST-0139,Tamil Nadu,Retail,P002,ApexBook Pro,Laptops,84999,66800,1,0.05,123,18,5,Nova Systems
+ORD-00237,2025-07-07,CUST-0231,Kerala,Retail,P004,Fusion Mouse,Accessories,1299,610,3,0.05,19,38,5,PeriWorks
+ORD-00662,2025-11-10,CUST-0143,Telangana,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,5,0.0,117,38,10,PeriWorks
+ORD-00034,2025-12-19,CUST-0092,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,4,0.1,41,25,4,DataForge
+ORD-00377,2025-09-02,CUST-0034,Karnataka,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,4,0.0,40,28,6,Silicon Hub
+ORD-00633,2025-12-31,CUST-0049,Karnataka,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,4,0.05,48,38,9,Vision Labs
+ORD-00245,2025-03-20,CUST-0073,Tamil Nadu,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,6,0.0,97,25,12,DataForge
+ORD-00155,2025-09-24,CUST-0024,Telangana,Retail,P007,CoreX 16GB RAM,Components,4199,3120,5,0.05,12,28,8,Silicon Hub
+ORD-00696,2025-02-07,CUST-0135,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.08,104,28,13,Silicon Hub
+ORD-00175,2025-05-26,CUST-0218,Kerala,Online,P010,Swift SSD 1TB,Storage,6999,4970,1,0.08,11,25,12,DataForge
+ORD-00052,2025-02-26,CUST-0307,Karnataka,Corporate,P014,MeshWave Duo,Networking,8999,6290,6,0.08,107,22,14,NetAxis
+ORD-00378,2025-02-07,CUST-0190,Kerala,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,3,0.0,66,25,7,DataForge
+ORD-00681,2025-04-08,CUST-0095,Tamil Nadu,Retail,P012,Vault HDD 4TB,Storage,8299,6140,2,0.03,44,25,4,DataForge
+ORD-00111,2025-02-12,CUST-0017,Tamil Nadu,Online,P015,SwitchHub 8P,Networking,3799,2470,1,0.0,99,22,5,NetAxis
+ORD-00172,2025-09-26,CUST-0036,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,3,0.1,77,22,9,NetAxis
+ORD-00149,2025-01-13,CUST-0051,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,2,0.0,59,38,14,PeriWorks
+ORD-00576,2025-10-22,CUST-0120,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,4,0.05,32,28,7,Silicon Hub
+ORD-00213,2025-12-04,CUST-0100,Kerala,Retail,P005,TypePro Keyboard,Accessories,2499,1320,5,0.0,27,38,14,PeriWorks
+ORD-00276,2025-08-12,CUST-0143,Karnataka,Retail,P005,TypePro Keyboard,Accessories,2499,1320,4,0.05,18,38,10,PeriWorks
+ORD-00417,2025-07-22,CUST-0318,Karnataka,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.0,84,38,14,PeriWorks
+ORD-00366,2025-01-20,CUST-0244,Tamil Nadu,Online,P001,ApexBook 14,Laptops,64999,51200,1,0.12,17,18,4,Nova Systems
+ORD-00449,2025-08-26,CUST-0132,Tamil Nadu,Online,P002,ApexBook Pro,Laptops,84999,66800,2,0.08,98,18,10,Nova Systems
+ORD-00226,2025-02-14,CUST-0160,Karnataka,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.05,22,38,6,PeriWorks
+ORD-00283,2025-03-10,CUST-0063,Karnataka,Online,P014,MeshWave Duo,Networking,8999,6290,1,0.05,52,22,6,NetAxis
+ORD-00242,2025-11-03,CUST-0272,Telangana,Corporate,P004,Fusion Mouse,Accessories,1299,610,1,0.12,18,38,4,PeriWorks
+ORD-00398,2025-02-21,CUST-0235,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,6,0.03,60,25,13,DataForge
+ORD-00326,2025-06-04,CUST-0314,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,2,0.03,103,38,7,PeriWorks
+ORD-00055,2025-12-12,CUST-0252,Tamil Nadu,Online,P009,PowerMax 650W,Components,5899,4210,3,0.0,59,28,4,VoltEdge
+ORD-00668,2025-09-23,CUST-0017,Kerala,Corporate,P002,ApexBook Pro,Laptops,84999,66800,2,0.1,62,18,9,Nova Systems
+ORD-00332,2025-06-21,CUST-0060,Telangana,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.1,50,38,6,Vision Labs
+ORD-00059,2025-10-13,CUST-0136,Telangana,Online,P015,SwitchHub 8P,Networking,3799,2470,3,0.12,113,22,4,NetAxis
+ORD-00541,2025-06-24,CUST-0035,Kerala,Online,P008,CoreX 32GB RAM,Components,7499,5580,5,0.0,74,28,8,Silicon Hub
+ORD-00521,2025-10-19,CUST-0297,Tamil Nadu,Online,P001,ApexBook 14,Laptops,64999,51200,3,0.0,125,18,8,Nova Systems
+ORD-00749,2025-03-03,CUST-0191,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,6,0.05,113,38,4,Vision Labs
+ORD-00522,2025-11-15,CUST-0160,Telangana,Corporate,P002,ApexBook Pro,Laptops,84999,66800,2,0.05,83,18,13,Nova Systems
+ORD-00597,2025-04-15,CUST-0046,Karnataka,Online,P014,MeshWave Duo,Networking,8999,6290,4,0.08,113,22,13,NetAxis
+ORD-00076,2025-06-23,CUST-0201,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,4,0.03,90,28,9,Silicon Hub
+ORD-00314,2025-06-28,CUST-0172,Tamil Nadu,Corporate,P001,ApexBook 14,Laptops,64999,51200,3,0.05,20,18,4,Nova Systems
+ORD-00124,2025-07-23,CUST-0318,Tamil Nadu,Corporate,P004,Fusion Mouse,Accessories,1299,610,1,0.0,65,38,9,PeriWorks
+ORD-00424,2025-02-11,CUST-0009,Telangana,Online,P014,MeshWave Duo,Networking,8999,6290,4,0.03,17,22,3,NetAxis
+ORD-00552,2025-11-28,CUST-0077,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,6,0.12,24,22,8,NetAxis
+ORD-00676,2025-08-29,CUST-0153,Telangana,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.1,112,28,7,Silicon Hub
+ORD-00127,2025-11-26,CUST-0199,Karnataka,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.03,61,38,10,PeriWorks
+ORD-00360,2025-01-28,CUST-0277,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.1,114,25,13,DataForge
+ORD-00425,2025-11-16,CUST-0318,Kerala,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,5,0.0,55,25,4,DataForge
+ORD-00161,2025-04-12,CUST-0056,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,5,0.08,86,22,4,NetAxis
+ORD-00743,2025-06-21,CUST-0088,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,4,0.05,107,22,10,NetAxis
+ORD-00660,2025-07-09,CUST-0060,Tamil Nadu,Retail,P010,Swift SSD 1TB,Storage,6999,4970,4,0.08,83,25,14,DataForge
+ORD-00096,2025-11-03,CUST-0028,Kerala,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,4,0.05,104,38,8,Vision Labs
+ORD-00491,2025-12-12,CUST-0244,Telangana,Online,P003,WorkMate 15,Laptops,55999,44200,2,0.1,69,18,9,Orbit Tech
+ORD-00367,2025-10-23,CUST-0180,Karnataka,Corporate,P009,PowerMax 650W,Components,5899,4210,1,0.03,53,28,3,VoltEdge
+ORD-00761,2025-05-29,CUST-0229,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,5,0.0,16,38,9,PeriWorks
+ORD-00342,2025-01-16,CUST-0033,Karnataka,Retail,P002,ApexBook Pro,Laptops,84999,66800,2,0.08,101,18,7,Nova Systems
+ORD-00429,2025-11-18,CUST-0186,Tamil Nadu,Online,P015,SwitchHub 8P,Networking,3799,2470,1,0.05,33,22,12,NetAxis
+ORD-00394,2025-01-17,CUST-0032,Telangana,Retail,P006,Vision HD Webcam,Accessories,3299,1850,5,0.08,28,38,10,Vision Labs
+ORD-00701,2025-01-16,CUST-0178,Tamil Nadu,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,4,0.05,36,25,12,DataForge
+ORD-00477,2025-09-19,CUST-0008,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,5,0.0,54,38,14,PeriWorks
+ORD-00692,2025-05-13,CUST-0249,Telangana,Retail,P011,Swift SSD 2TB,Storage,11999,8820,2,0.05,40,25,9,DataForge
+ORD-00072,2025-06-14,CUST-0152,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,6,0.0,98,28,4,Silicon Hub
+ORD-00725,2025-09-05,CUST-0023,Kerala,Retail,P005,TypePro Keyboard,Accessories,2499,1320,5,0.03,84,38,3,PeriWorks
+ORD-00133,2025-11-04,CUST-0002,Kerala,Retail,P013,LinkPro Router,Networking,4499,2940,6,0.0,92,22,5,NetAxis
+ORD-00765,2025-05-07,CUST-0107,Tamil Nadu,Corporate,P004,Fusion Mouse,Accessories,1299,610,2,0.05,9,38,6,PeriWorks
+ORD-00560,2025-11-22,CUST-0302,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,3,0.03,48,38,5,PeriWorks
+ORD-00116,2025-05-16,CUST-0298,Karnataka,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.0,66,38,5,PeriWorks
+ORD-00108,2025-04-27,CUST-0180,Kerala,Online,P013,LinkPro Router,Networking,4499,2940,1,0.08,100,22,13,NetAxis
+ORD-00301,2025-06-18,CUST-0161,Kerala,Retail,P009,PowerMax 650W,Components,5899,4210,4,0.05,75,28,4,VoltEdge
+ORD-00554,2025-09-23,CUST-0166,Telangana,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.03,51,38,10,PeriWorks
+ORD-00728,2025-04-28,CUST-0073,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,2,0.0,27,25,3,DataForge
+ORD-00463,2025-12-17,CUST-0187,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,2,0.0,48,25,6,DataForge
+ORD-00012,2025-09-26,CUST-0131,Tamil Nadu,Retail,P012,Vault HDD 4TB,Storage,8299,6140,3,0.08,144,25,4,DataForge
+ORD-00494,2025-05-16,CUST-0173,Kerala,Online,P005,TypePro Keyboard,Accessories,2499,1320,1,0.03,51,38,12,PeriWorks
+ORD-00638,2025-01-30,CUST-0074,Karnataka,Retail,P014,MeshWave Duo,Networking,8999,6290,1,0.05,104,22,5,NetAxis
+ORD-00336,2025-12-12,CUST-0114,Kerala,Retail,P005,TypePro Keyboard,Accessories,2499,1320,4,0.0,84,38,9,PeriWorks
+ORD-00495,2025-11-07,CUST-0217,Karnataka,Online,P003,WorkMate 15,Laptops,55999,44200,3,0.0,66,18,5,Orbit Tech
+ORD-00398,2025-02-21,CUST-0235,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,6,0.03,60,25,13,DataForge
+ORD-00229,2025-09-19,CUST-0290,Karnataka,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,1,0.08,111,25,8,DataForge
+ORD-00594,2025-06-02,CUST-0053,Tamil Nadu,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,4,0.0,24,28,4,Silicon Hub
+ORD-00027,2025-12-01,CUST-0271,Telangana,Online,P015,SwitchHub 8P,Networking,3799,2470,3,0.08,116,22,13,NetAxis
+ORD-00476,2025-12-18,CUST-0063,Kerala,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.12,57,38,3,PeriWorks
+ORD-00397,2025-05-18,CUST-0054,Tamil Nadu,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,1,0.05,84,28,10,Silicon Hub
+ORD-00227,2025-07-11,CUST-0312,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,6,0.05,50,28,3,Silicon Hub
+ORD-00154,2025-03-04,CUST-0203,Telangana,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.05,97,18,7,Orbit Tech
+ORD-00687,2025-08-04,CUST-0077,Telangana,Online,P010,Swift SSD 1TB,Storage,6999,4970,6,0.1,77,25,13,DataForge
+ORD-00645,2025-02-13,CUST-0197,Kerala,Retail,P012,Vault HDD 4TB,Storage,8299,6140,1,0.08,50,25,11,DataForge
+ORD-00762,2025-01-04,CUST-0007,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.03,14,38,6,PeriWorks
+ORD-00649,2025-08-13,CUST-0082,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,3,0.12,38,38,7,PeriWorks
+ORD-00683,2025-11-17,CUST-0312,Kerala,Online,P001,ApexBook 14,Laptops,64999,51200,2,0.08,111,18,5,Nova Systems
+ORD-00126,2025-08-28,CUST-0095,Kerala,Retail,P001,ApexBook 14,Laptops,64999,51200,1,0.08,39,18,3,Nova Systems
+ORD-00312,2025-06-20,CUST-0032,Telangana,Retail,P006,Vision HD Webcam,Accessories,3299,1850,4,0.0,58,38,12,Vision Labs
+ORD-00343,2025-10-21,CUST-0281,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,3,0.0,42,22,13,NetAxis
+ORD-00530,2025-01-15,CUST-0318,Telangana,Corporate,P001,ApexBook 14,Laptops,64999,51200,1,0.08,124,18,3,Nova Systems
+ORD-00659,2025-08-26,CUST-0260,Karnataka,Online,P002,ApexBook Pro,Laptops,84999,66800,2,0.05,67,18,14,Nova Systems
+ORD-00489,2025-10-15,CUST-0277,Tamil Nadu,Retail,P002,ApexBook Pro,Laptops,84999,66800,1,0.0,91,18,10,Nova Systems
+ORD-00063,2025-02-07,CUST-0277,Tamil Nadu,Retail,P010,Swift SSD 1TB,Storage,6999,4970,4,0.1,32,25,3,DataForge
+ORD-00412,2025-04-28,CUST-0116,Kerala,Retail,P009,PowerMax 650W,Components,5899,4210,1,0.08,40,28,5,VoltEdge
+ORD-00666,2025-11-08,CUST-0041,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,6,0.0,21,28,9,Silicon Hub
+ORD-00038,2025-06-21,CUST-0209,Karnataka,Retail,P006,Vision HD Webcam,Accessories,3299,1850,1,0.1,129,38,6,Vision Labs
+ORD-00427,2025-02-12,CUST-0205,Tamil Nadu,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.03,78,18,5,Orbit Tech
+ORD-00119,2025-09-07,CUST-0287,Telangana,Retail,P013,LinkPro Router,Networking,4499,2940,1,0.0,98,22,12,NetAxis
+ORD-00759,2025-11-05,CUST-0191,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,1,0.08,93,28,9,Silicon Hub
+ORD-00444,2025-09-07,CUST-0175,Tamil Nadu,Corporate,P015,SwitchHub 8P,Networking,3799,2470,1,0.05,27,22,14,NetAxis
+ORD-00337,2025-11-09,CUST-0022,Tamil Nadu,Online,P009,PowerMax 650W,Components,5899,4210,1,0.05,68,28,7,VoltEdge
+ORD-00621,2025-04-10,CUST-0108,Kerala,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,3,0.03,13,38,7,PeriWorks
+ORD-00384,2025-10-03,CUST-0305,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,2,0.1,15,18,10,Nova Systems
+ORD-00201,2025-12-16,CUST-0126,Karnataka,Retail,P001,ApexBook 14,Laptops,64999,51200,3,0.1,30,18,10,Nova Systems
+ORD-00110,2025-02-11,CUST-0209,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,3,0.12,80,28,4,Silicon Hub
+ORD-00165,2025-05-13,CUST-0226,Karnataka,Retail,P013,LinkPro Router,Networking,4499,2940,6,0.05,80,22,8,NetAxis
+ORD-00753,2025-11-27,CUST-0039,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,4,0.08,94,28,5,Silicon Hub
+ORD-00042,2025-06-10,CUST-0102,Telangana,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,5,0.05,36,25,9,DataForge
+ORD-00486,2025-02-09,CUST-0061,Karnataka,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,1,0.0,46,25,10,DataForge
+ORD-00223,2025-12-17,CUST-0036,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,4,0.03,67,22,4,NetAxis
+ORD-00054,2025-08-19,CUST-0150,Kerala,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,3,0.05,105,28,9,Silicon Hub
+ORD-00556,2025-11-15,CUST-0110,Telangana,Online,P007,CoreX 16GB RAM,Components,4199,3120,2,0.08,45,28,9,Silicon Hub
+ORD-00039,2025-11-10,CUST-0283,Karnataka,Retail,P011,Swift SSD 2TB,Storage,11999,8820,2,0.0,89,25,3,DataForge
+ORD-00745,2025-02-05,CUST-0304,Karnataka,Retail,P003,WorkMate 15,Laptops,55999,44200,1,0.05,46,18,9,Orbit Tech
+ORD-00057,2025-05-10,CUST-0308,Telangana,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.0,114,38,4,Vision Labs
+ORD-00205,2025-11-21,CUST-0061,Telangana,Retail,P015,SwitchHub 8P,Networking,3799,2470,6,0.05,83,22,4,NetAxis
+ORD-00563,2025-06-05,CUST-0185,Karnataka,Retail,P003,WorkMate 15,Laptops,55999,44200,1,0.03,63,18,3,Orbit Tech
+ORD-00637,2025-04-13,CUST-0173,Karnataka,Online,P006,Vision HD Webcam,Accessories,3299,1850,3,0.05,44,38,3,Vision Labs
+ORD-00487,2025-12-27,CUST-0110,Telangana,Retail,P010,Swift SSD 1TB,Storage,6999,4970,5,0.08,41,25,3,DataForge
+ORD-00156,2025-10-01,CUST-0271,Karnataka,Corporate,P004,Fusion Mouse,Accessories,1299,610,6,0.0,45,38,11,PeriWorks
+ORD-00144,2025-12-02,CUST-0033,Kerala,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.03,100,18,10,Orbit Tech
+ORD-00122,2025-05-23,CUST-0007,Kerala,Online,P001,ApexBook 14,Laptops,64999,51200,1,0.0,40,18,6,Nova Systems
+ORD-00086,2025-04-11,CUST-0270,Karnataka,Online,P002,ApexBook Pro,Laptops,84999,66800,3,0.05,120,18,12,Nova Systems
+ORD-00203,2025-01-03,CUST-0252,Telangana,Retail,P007,CoreX 16GB RAM,Components,4199,3120,4,0.03,61,28,13,Silicon Hub
+ORD-00097,2025-06-02,CUST-0119,Kerala,Online,P001,ApexBook 14,Laptops,64999,51200,2,0.0,42,18,4,Nova Systems
+ORD-00238,2025-02-23,CUST-0141,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,1,0.03,24,38,9,PeriWorks
+ORD-00665,2025-07-10,CUST-0218,Tamil Nadu,Retail,P002,ApexBook Pro,Laptops,84999,66800,3,0.1,64,18,3,Nova Systems
+ORD-00699,2025-04-13,CUST-0239,Kerala,Retail,P010,Swift SSD 1TB,Storage,6999,4970,1,0.08,70,25,7,DataForge
+ORD-00266,2025-10-22,CUST-0083,Kerala,Corporate,P001,ApexBook 14,Laptops,64999,51200,2,0.1,25,18,6,Nova Systems
+ORD-00442,2025-01-01,CUST-0063,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,3,0.0,20,28,4,Silicon Hub
+ORD-00464,2025-07-10,CUST-0183,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.03,97,25,13,DataForge
+ORD-00643,2025-07-18,CUST-0026,Karnataka,Corporate,P002,ApexBook Pro,Laptops,84999,66800,1,0.08,71,18,13,Nova Systems
+ORD-00639,2025-06-11,CUST-0205,Tamil Nadu,,P013,LinkPro Router,Networking,4499,2940,1,0.03,14,22,7,NetAxis
+ORD-00162,2025-09-30,CUST-0292,Karnataka,Online,P005,TypePro Keyboard,Accessories,2499,1320,6,0.0,53,38,12,PeriWorks
+ORD-00748,2025-07-28,CUST-0254,Kerala,Retail,P009,PowerMax 650W,Components,5899,4210,5,0.05,31,28,5,VoltEdge
+ORD-00731,2025-12-09,CUST-0217,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,5,0.05,100,28,6,Silicon Hub
+ORD-00707,2025-11-21,CUST-0070,Telangana,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,6,0.0,94,38,8,PeriWorks
+ORD-00186,2025-08-15,CUST-0242,Karnataka,Retail,P012,Vault HDD 4TB,Storage,8299,6140,5,0.03,113,25,6,DataForge
+ORD-00142,2025-04-15,CUST-0052,Karnataka,Online,P004,Fusion Mouse,Accessories,1299,610,3,0.1,51,38,11,PeriWorks
+ORD-00512,2025-07-31,CUST-0259,Karnataka,Retail,P006,Vision HD Webcam,Accessories,3299,1850,3,0.1,76,38,6,Vision Labs
+ORD-00598,2025-05-08,CUST-0279,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,6,0.05,51,28,4,VoltEdge
+ORD-00290,2025-06-29,CUST-0073,Karnataka,Retail,P013,LinkPro Router,Networking,4499,2940,1,0.08,62,22,14,NetAxis
+ORD-00196,2025-02-12,CUST-0010,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.1,26,38,10,PeriWorks
+ORD-00605,2025-03-18,CUST-0062,Tamil Nadu,Corporate,P002,ApexBook Pro,Laptops,84999,66800,2,0.05,75,18,6,Nova Systems
+ORD-00518,2025-06-21,CUST-0211,Karnataka,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,1,0.0,14,28,13,Silicon Hub
+ORD-00450,2025-03-27,CUST-0181,Kerala,Online,P009,PowerMax 650W,Components,5899,4210,6,0.1,28,28,11,VoltEdge
+ORD-00654,2025-11-30,CUST-0164,Kerala,Online,P015,SwitchHub 8P,Networking,3799,2470,2,0.03,62,22,12,NetAxis
+ORD-00358,2025-11-12,CUST-0045,Kerala,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,2,0.05,38,38,12,Vision Labs
+ORD-00675,2025-03-06,CUST-0250,Kerala,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.08,42,25,10,DataForge
+ORD-00531,2025-06-30,CUST-0112,Tamil Nadu,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,1,0.08,68,25,3,DataForge
+ORD-00763,2025-01-30,CUST-0102,Karnataka,Online,P009,PowerMax 650W,Components,5899,4210,2,0.1,22,28,3,VoltEdge
+ORD-00488,2025-07-23,CUST-0261,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,2,0.03,128,18,8,Nova Systems
+ORD-00694,2025-10-28,CUST-0132,Karnataka,Online,P006,Vision HD Webcam,Accessories,3299,1850,1,0.1,32,38,11,Vision Labs
+ORD-00036,2025-07-07,CUST-0252,Tamil Nadu,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,4,0.0,140,25,6,DataForge
+ORD-00075,2025-10-08,CUST-0188,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,4,0.08,94,28,10,Silicon Hub
+ORD-00315,2025-07-01,CUST-0270,Karnataka,Corporate,P001,ApexBook 14,Laptops,64999,51200,1,0.03,19,18,6,Nova Systems
+ORD-00160,2025-09-22,CUST-0213,Tamil Nadu,Retail,P010,Swift SSD 1TB,Storage,6999,4970,5,0.0,16,25,4,DataForge
+ORD-00298,2025-07-02,CUST-0133,Kerala,Corporate,P004,Fusion Mouse,Accessories,1299,610,1,0.0,111,38,8,PeriWorks
+ORD-00211,2025-02-03,CUST-0318,Karnataka,Online,P015,SwitchHub 8P,Networking,3799,2470,5,0.08,78,22,13,NetAxis
+ORD-00436,2025-11-01,CUST-0175,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,1,0.05,9,18,8,Nova Systems
+ORD-00065,2025-11-05,CUST-0093,Tamil Nadu,Corporate,P009,PowerMax 650W,Components,5899,4210,1,0.03,58,28,13,VoltEdge
+ORD-00756,2025-03-30,CUST-0103,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,3,0.05,107,38,11,Vision Labs
+ORD-00286,2025-07-31,CUST-0205,Telangana,Retail,P015,SwitchHub 8P,Networking,3799,2470,3,0.1,46,22,7,NetAxis
+ORD-00371,2025-08-01,CUST-0273,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,1,0.0,102,38,14,PeriWorks
+ORD-00410,2025-06-29,CUST-0160,Karnataka,Online,P009,PowerMax 650W,Components,5899,4210,3,0.05,41,28,8,VoltEdge
+ORD-00754,2025-12-15,CUST-0021,Kerala,Online,P006,Vision HD Webcam,Accessories,3299,1850,3,0.03,110,38,12,Vision Labs
+ORD-00002,2025-04-04,CUST-0178,Kerala,Online,P007,CoreX 16GB RAM,Components,4199,3120,1,0.0,53,28,4,Silicon Hub
+ORD-00209,2025-06-04,CUST-0186,Karnataka,Retail,P010,Swift SSD 1TB,Storage,6999,4970,5,0.0,107,25,8,DataForge
+ORD-00093,2025-02-16,CUST-0259,Karnataka,Online,P013,LinkPro Router,Networking,4499,2940,5,0.08,107,22,8,NetAxis
+ORD-00320,2025-04-19,CUST-0129,Kerala,Online,P010,Swift SSD 1TB,Storage,6999,4970,2,0.03,75,25,7,DataForge
+ORD-00550,2025-12-07,CUST-0318,Karnataka,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,3,0.08,78,25,7,DataForge
+ORD-00089,2025-08-02,CUST-0008,Telangana,Online,P007,CoreX 16GB RAM,Components,4199,3120,3,0.0,30,28,7,Silicon Hub
+ORD-00652,2025-03-22,CUST-0088,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,3,0.08,115,18,7,Nova Systems
+ORD-00216,2025-02-08,CUST-0278,Kerala,Corporate,P015,SwitchHub 8P,Networking,3799,2470,5,0.08,73,22,10,NetAxis
+ORD-00139,2025-07-19,CUST-0075,Tamil Nadu,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,6,0.0,21,25,6,DataForge
+ORD-00609,2025-03-06,CUST-0139,Telangana,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.0,21,28,14,Silicon Hub
+ORD-00677,2025-01-22,CUST-0238,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,5,0.0,35,38,14,Vision Labs
+ORD-00262,2025-02-08,CUST-0132,Tamil Nadu,Corporate,P015,SwitchHub 8P,Networking,3799,2470,4,0.1,52,22,10,NetAxis
+ORD-00575,2025-04-13,CUST-0281,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.03,60,25,11,DataForge
+ORD-00247,2025-06-24,CUST-0249,Kerala,Retail,P006,Vision HD Webcam,Accessories,3299,1850,2,0.03,76,38,12,Vision Labs
+ORD-00499,2025-08-11,CUST-0087,Tamil Nadu,Corporate,P015,SwitchHub 8P,Networking,3799,2470,3,0.05,13,22,4,NetAxis
+ORD-00667,2025-10-26,CUST-0233,Kerala,Retail,P014,MeshWave Duo,Networking,8999,6290,5,0.1,98,22,9,NetAxis
+ORD-00479,2025-03-08,CUST-0257,Karnataka,Retail,P005,TypePro Keyboard,Accessories,2499,1320,2,0.03,52,38,6,PeriWorks
+ORD-00025,2025-06-02,CUST-0148,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,1,0.1,113,28,12,Silicon Hub
+ORD-00082,2025-03-27,CUST-0169,Tamil Nadu,Corporate,P001,ApexBook 14,Laptops,64999,51200,2,0.0,48,18,14,Nova Systems
+ORD-00705,2025-03-25,CUST-0068,Karnataka,Retail,P011,Swift SSD 2TB,Storage,11999,8820,3,0.12,33,25,13,DataForge
+ORD-00448,2025-01-15,CUST-0227,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,2,0.12,36,22,4,NetAxis
+ORD-00253,2025-12-05,CUST-0204,Tamil Nadu,Retail,P012,Vault HDD 4TB,Storage,8299,6140,2,0.08,101,25,6,DataForge
+ORD-00747,2025-04-08,CUST-0142,Karnataka,Retail,P005,TypePro Keyboard,Accessories,2499,1320,2,0.05,71,38,9,PeriWorks
+ORD-00549,2025-04-16,CUST-0239,Kerala,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,5,0.0,60,25,10,DataForge
+ORD-00415,2025-11-08,CUST-0228,Telangana,Retail,P006,Vision HD Webcam,Accessories,3299,1850,4,0.05,24,38,7,Vision Labs
+ORD-00109,2025-09-30,CUST-0215,Kerala,Retail,P015,SwitchHub 8P,Networking,3799,2470,3,0.08,100,22,13,NetAxis
+ORD-00577,2025-03-09,CUST-0317,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,1,0.03,117,22,12,NetAxis
+ORD-00506,2025-07-19,CUST-0043,Telangana,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.05,89,25,3,DataForge
+ORD-00193,2025-11-10,CUST-0169,Tamil Nadu,Online,P011,Swift SSD 2TB,Storage,11999,8820,5,0.12,53,25,3,DataForge
+ORD-00650,2025-03-12,CUST-0259,Karnataka,Online,P002,ApexBook Pro,Laptops,84999,66800,2,0.03,69,18,13,Nova Systems
+ORD-00673,2025-12-07,CUST-0098,Kerala,Online,P012,Vault HDD 4TB,Storage,8299,6140,4,0.0,46,25,9,DataForge
+ORD-00492,2025-01-02,CUST-0068,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,6,0.0,79,38,4,Vision Labs
+ORD-00628,2025-10-26,CUST-0268,Tamil Nadu,Retail,P002,ApexBook Pro,Laptops,84999,66800,2,0.0,72,18,5,Nova Systems
+ORD-00583,2025-06-18,CUST-0088,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.0,58,25,9,DataForge
+ORD-00137,2025-02-10,CUST-0187,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,6,0.08,55,38,13,PeriWorks
+ORD-00564,2025-11-27,CUST-0297,Tamil Nadu,Retail,P012,Vault HDD 4TB,Storage,8299,6140,3,0.03,57,25,9,DataForge
+ORD-00050,2025-08-03,CUST-0203,Kerala,Retail,P012,Vault HDD 4TB,Storage,8299,6140,5,0.03,128,25,10,DataForge
+ORD-00355,2025-03-16,CUST-0048,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,1,0.03,40,38,6,Vision Labs
+ORD-00182,2025-06-12,CUST-0274,Karnataka,Online,P012,Vault HDD 4TB,Storage,8299,6140,2,0.12,118,25,4,DataForge
+ORD-00350,2025-06-19,CUST-0061,Kerala,Retail,P009,PowerMax 650W,Components,5899,4210,1,0.03,64,28,11,VoltEdge
+ORD-00634,2025-09-11,CUST-0046,Karnataka,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.05,51,25,9,DataForge
+ORD-00626,2025-03-06,CUST-0145,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,6,0.03,42,28,4,Silicon Hub
+ORD-00341,2025-07-01,CUST-0134,Telangana,Retail,P006,Vision HD Webcam,Accessories,3299,1850,5,0.0,45,38,8,Vision Labs
+ORD-00305,2025-10-05,CUST-0174,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,6,0.12,9,38,4,PeriWorks
+ORD-00317,2025-12-12,CUST-0161,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,5,0.12,53,38,11,Vision Labs
+ORD-00447,2025-08-03,CUST-0038,Tamil Nadu,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.08,75,18,8,Orbit Tech
+ORD-00228,2025-01-21,CUST-0315,Telangana,Online,P009,PowerMax 650W,Components,5899,4210,4,0.05,14,28,11,VoltEdge
+ORD-00377,2025-09-02,CUST-0034,Karnataka,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,4,0.0,40,28,6,Silicon Hub
+ORD-00722,2025-02-25,CUST-0261,Karnataka,Retail,P006,Vision HD Webcam,Accessories,3299,1850,3,0.03,24,38,4,Vision Labs
+ORD-00625,2025-06-19,CUST-0032,Tamil Nadu,Online,P009,PowerMax 650W,Components,5899,4210,3,0.0,45,28,3,VoltEdge
+ORD-00219,2025-02-01,CUST-0232,Telangana,Online,P002,ApexBook Pro,Laptops,84999,66800,1,0.08,106,18,8,Nova Systems
+ORD-00693,2025-05-04,CUST-0138,Kerala,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.03,54,18,11,Orbit Tech
+ORD-00014,2025-06-05,CUST-0097,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.05,44,28,7,Silicon Hub
+ORD-00741,2025-11-01,CUST-0291,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.05,119,38,10,Vision Labs
+ORD-00751,2025-04-21,CUST-0222,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,5,0.05,88,28,10,Silicon Hub
+ORD-00053,2025-04-15,CUST-0017,Karnataka,Retail,P014,MeshWave Duo,Networking,8999,6290,5,0.05,102,22,4,NetAxis
+ORD-00567,2025-10-22,CUST-0136,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,6,0.03,68,28,3,Silicon Hub
+ORD-00439,2025-07-03,CUST-0133,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.05,98,25,7,DataForge
+ORD-00697,2025-01-13,CUST-0317,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,1,0.05,110,18,11,Nova Systems
+ORD-00405,2025-11-11,CUST-0064,Kerala,Online,P004,Fusion Mouse,Accessories,1299,610,3,0.08,92,38,6,PeriWorks
+ORD-00311,2025-11-08,CUST-0121,Karnataka,Retail,P006,Vision HD Webcam,Accessories,3299,1850,1,0.05,62,38,10,Vision Labs
+ORD-00591,2025-06-21,CUST-0089,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,4,0.03,20,38,6,PeriWorks
+ORD-00013,2025-07-05,CUST-0289,Tamil Nadu,Online,P011,Swift SSD 2TB,Storage,11999,8820,1,0.0,99,25,9,DataForge
+ORD-00764,2025-11-08,CUST-0035,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,3,0.1,11,38,13,PeriWorks
+ORD-00117,2025-02-26,CUST-0029,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,1,0.1,41,18,3,Nova Systems
+ORD-00381,2025-02-13,CUST-0012,Tamil Nadu,Corporate,P004,Fusion Mouse,Accessories,1299,610,4,0.03,97,38,12,PeriWorks
+ORD-00607,2025-01-29,CUST-0190,Telangana,Retail,P010,Swift SSD 1TB,Storage,6999,4970,1,0.12,10,25,3,DataForge
+ORD-00374,2025-08-25,CUST-0213,Kerala,Corporate,P015,SwitchHub 8P,Networking,3799,2470,2,0.05,39,22,8,NetAxis
+ORD-00272,2025-09-12,CUST-0099,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,4,0.1,29,25,10,DataForge
+ORD-00240,2025-12-06,CUST-0254,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,4,0.05,63,22,9,NetAxis
+ORD-00655,2025-11-09,CUST-0254,Telangana,Online,P006,Vision HD Webcam,Accessories,3299,1850,4,0.08,40,38,4,Vision Labs
+ORD-00700,2025-04-10,CUST-0281,Tamil Nadu,Online,P015,SwitchHub 8P,Networking,3799,2470,5,0.03,57,22,12,NetAxis
+ORD-00653,2025-11-18,CUST-0023,Karnataka,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,5,0.0,28,28,14,Silicon Hub
+ORD-00140,2025-12-04,CUST-0316,Telangana,Retail,P013,LinkPro Router,Networking,4499,2940,1,0.12,91,22,7,NetAxis
+ORD-00241,2025-06-15,CUST-0245,Kerala,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.05,47,28,9,Silicon Hub
+ORD-00400,2025-09-05,CUST-0252,Tamil Nadu,Corporate,P003,WorkMate 15,Laptops,55999,44200,1,0.03,79,18,10,Orbit Tech
+ORD-00278,2025-06-27,CUST-0247,Kerala,Online,P004,Fusion Mouse,Accessories,1299,610,1,0.08,120,38,5,PeriWorks
+ORD-00565,2025-03-12,CUST-0137,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.05,72,25,10,DataForge
+ORD-00440,2025-06-16,CUST-0096,Tamil Nadu,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.05,77,18,14,Orbit Tech
+ORD-00498,2025-08-13,CUST-0091,Telangana,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.03,64,18,12,Orbit Tech
+ORD-00164,2025-01-10,CUST-0129,Karnataka,Online,P010,Swift SSD 1TB,Storage,6999,4970,4,0.1,12,25,5,DataForge
+ORD-00258,2025-10-20,CUST-0263,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,1,0.08,54,28,14,Silicon Hub
+ORD-00178,2025-10-29,CUST-0239,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,1,0.08,74,28,12,Silicon Hub
+ORD-00408,2025-02-13,CUST-0101,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,3,0.0,31,28,13,Silicon Hub
+ORD-00561,2025-02-04,CUST-0051,Telangana,Retail,P005,TypePro Keyboard,Accessories,2499,1320,4,0.05,34,38,5,PeriWorks
+ORD-00070,2025-07-03,CUST-0251,Karnataka,Retail,P015,SwitchHub 8P,Networking,3799,2470,4,0.05,104,22,5,NetAxis
+ORD-00324,2025-08-03,CUST-0144,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,1,0.0,50,28,10,Silicon Hub
+ORD-00256,2025-04-04,CUST-0017,Tamil Nadu,Online,P012,Vault HDD 4TB,Storage,8299,6140,4,0.1,97,25,9,DataForge
+ORD-00641,2025-09-04,CUST-0316,Telangana,Online,P008,CoreX 32GB RAM,Components,7499,5580,4,0.08,36,28,12,Silicon Hub
+ORD-00022,2025-04-20,CUST-0107,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,6,0.05,36,28,7,Silicon Hub
+ORD-00435,2025-11-12,CUST-0219,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,5,0.08,64,28,9,Silicon Hub
+ORD-00387,2025-08-15,CUST-0247,Telangana,Retail,P004,Fusion Mouse,Accessories,1299,610,2,0.03,95,38,10,PeriWorks
+ORD-00503,2025-08-03,CUST-0104,Kerala,Retail,P007,CoreX 16GB RAM,Components,4199,3120,1,0.0,58,28,3,Silicon Hub
+ORD-00490,2025-10-07,CUST-0244,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,1,0.08,16,28,7,Silicon Hub
+ORD-00037,2025-08-02,CUST-0299,Karnataka,Online,P004,Fusion Mouse,Accessories,1299,610,5,0.05,80,38,13,PeriWorks
+ORD-00624,2025-11-02,CUST-0091,Telangana,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.08,61,18,12,Orbit Tech
+ORD-00553,2025-04-01,CUST-0300,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.0,47,28,10,Silicon Hub
+ORD-00586,2025-10-03,CUST-0203,Karnataka,Online,P005,TypePro Keyboard,Accessories,2499,1320,3,0.1,24,38,12,PeriWorks
+ORD-00475,2025-07-06,CUST-0085,Tamil Nadu,Retail,P015,SwitchHub 8P,Networking,3799,2470,6,0.0,16,22,4,NetAxis
+ORD-00646,2025-03-25,CUST-0077,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,1,0.08,9,28,7,Silicon Hub
+ORD-00040,2025-05-08,CUST-0047,Tamil Nadu,Retail,P012,Vault HDD 4TB,Storage,8299,6140,6,0.1,134,25,9,DataForge
+ORD-00187,2025-10-01,CUST-0022,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,6,0.0,62,28,12,Silicon Hub
+ORD-00269,2025-11-30,CUST-0260,Karnataka,Retail,P004,Fusion Mouse,Accessories,1299,610,4,0.03,122,38,6,PeriWorks
+ORD-00252,2025-02-10,CUST-0150,Tamil Nadu,Online,P011,Swift SSD 2TB,Storage,11999,8820,3,0.0,39,25,5,DataForge
+ORD-00757,2025-11-01,CUST-0081,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,2,0.05,29,28,13,VoltEdge
+ORD-00630,2025-12-05,CUST-0031,Kerala,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,5,0.08,8,38,8,PeriWorks
+ORD-00365,2025-02-24,CUST-0310,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,6,0.08,54,28,13,VoltEdge
+ORD-00035,2025-02-27,CUST-0003,Karnataka,Corporate,P002,ApexBook Pro,Laptops,84999,66800,2,0.05,124,18,14,Nova Systems
+ORD-00547,2025-12-24,CUST-0260,Karnataka,Corporate,P004,Fusion Mouse,Accessories,1299,610,2,0.1,53,38,5,PeriWorks
+ORD-00078,2025-02-17,CUST-0024,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,1,0.1,33,28,9,Silicon Hub
+ORD-00430,2025-07-17,CUST-0145,Tamil Nadu,Retail,P015,SwitchHub 8P,Networking,3799,2470,5,0.0,28,22,10,NetAxis
+ORD-00729,2025-02-15,CUST-0063,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,6,0.05,111,22,12,NetAxis
+ORD-00709,2025-07-25,CUST-0069,Karnataka,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,2,0.1,102,28,9,Silicon Hub
+ORD-00171,2025-12-26,CUST-0301,Kerala,Retail,P014,MeshWave Duo,Networking,8999,6290,4,0.0,74,22,4,NetAxis
+ORD-00356,2025-12-09,CUST-0011,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,6,0.0,16,28,6,Silicon Hub
+ORD-00724,2025-08-27,CUST-0111,,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.05,19,38,4,Vision Labs
+ORD-00130,2025-10-03,CUST-0048,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,3,0.12,98,38,14,Vision Labs
+ORD-00454,2025-01-05,CUST-0080,Kerala,Corporate,P003,WorkMate 15,Laptops,55999,44200,1,0.1,71,18,13,Orbit Tech
+ORD-00076,2025-06-23,CUST-0201,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,4,0.03,90,28,9,Silicon Hub
+ORD-00316,2025-01-22,CUST-0316,Karnataka,Retail,P003,WorkMate 15,Laptops,55999,44200,1,0.12,81,18,6,Orbit Tech
+ORD-00380,2025-01-21,CUST-0046,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,5,0.0,33,38,7,Vision Labs
+ORD-00357,2025-03-27,CUST-0043,Karnataka,Online,P015,SwitchHub 8P,Networking,3799,2470,2,0.0,41,22,9,NetAxis
+ORD-00263,2025-11-28,CUST-0080,Tamil Nadu,Online,P015,SwitchHub 8P,Networking,3799,2470,3,0.03,49,22,12,NetAxis
+ORD-00396,2025-12-11,CUST-0009,Tamil Nadu,Retail,P003,WorkMate 15,Laptops,55999,44200,1,0.1,80,18,7,Orbit Tech
+ORD-00401,2025-07-18,CUST-0248,Karnataka,Retail,P012,Vault HDD 4TB,Storage,8299,6140,2,0.03,83,25,7,DataForge
+ORD-00443,2025-04-02,CUST-0008,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,3,0.12,17,28,5,Silicon Hub
+ORD-00100,2025-09-29,CUST-0077,Tamil Nadu,Corporate,P013,LinkPro Router,Networking,4499,2940,2,0.1,101,22,13,NetAxis
+ORD-00370,2025-10-02,CUST-0312,Karnataka,Online,P014,MeshWave Duo,Networking,8999,6290,6,0.05,36,22,7,NetAxis
+ORD-00712,2025-04-01,CUST-0040,Karnataka,Retail,P004,Fusion Mouse,Accessories,1299,610,5,0.0,25,38,3,PeriWorks
+ORD-00620,2025-11-11,CUST-0142,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,6,0.08,58,38,12,Vision Labs
+ORD-00234,2025-10-10,CUST-0057,Karnataka,Retail,P011,Swift SSD 2TB,Storage,11999,8820,6,0.03,43,25,7,DataForge
+ORD-00726,2025-05-11,CUST-0040,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,4,0.1,15,38,7,Vision Labs
+ORD-00738,2025-06-25,CUST-0186,Kerala,Online,P009,PowerMax 650W,Components,5899,4210,3,0.05,36,28,7,VoltEdge
+ORD-00017,2025-08-22,CUST-0149,Kerala,Online,P005,TypePro Keyboard,Accessories,2499,1320,2,0.0,85,38,13,PeriWorks
+ORD-00299,2025-01-08,CUST-0166,Tamil Nadu,Corporate,P014,MeshWave Duo,Networking,8999,6290,2,0.1,50,22,14,NetAxis
+ORD-00746,2025-11-29,CUST-0300,Kerala,Retail,P008,CoreX 32GB RAM,Components,7499,5580,2,0.03,98,28,12,Silicon Hub
+ORD-00632,2025-05-11,CUST-0225,Kerala,Corporate,P013,LinkPro Router,Networking,4499,2940,4,0.05,15,22,14,NetAxis
+ORD-00666,2025-11-08,CUST-0041,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,6,0.0,21,28,9,Silicon Hub
+ORD-00393,2025-09-07,CUST-0037,Karnataka,Online,P001,ApexBook 14,Laptops,64999,51200,1,0.08,12,18,11,Nova Systems
+ORD-00020,2025-08-23,CUST-0111,Tamil Nadu,Corporate,P014,MeshWave Duo,Networking,8999,6290,3,0.05,121,22,8,NetAxis
+ORD-00569,2025-09-28,CUST-0141,Telangana,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,5,0.08,29,38,14,PeriWorks
+ORD-00044,2025-07-30,CUST-0033,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,6,0.1,123,38,11,Vision Labs
+ORD-00670,2025-07-10,CUST-0141,Karnataka,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.05,58,18,4,Orbit Tech
+ORD-00407,2025-06-19,CUST-0261,Karnataka,Corporate,P015,SwitchHub 8P,Networking,3799,2470,2,0.08,34,22,5,NetAxis
+ORD-00141,2025-08-11,CUST-0262,Karnataka,Online,P005,TypePro Keyboard,Accessories,2499,1320,1,0.0,61,38,13,PeriWorks
+ORD-00657,2025-01-04,CUST-0114,Tamil Nadu,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,6,0.05,87,25,14,DataForge
+ORD-00081,2025-05-08,CUST-0047,Tamil Nadu,Online,P011,Swift SSD 2TB,Storage,11999,8820,6,0.08,77,25,11,DataForge
+ORD-00432,2025-01-12,CUST-0167,Karnataka,Online,P001,ApexBook 14,Laptops,64999,51200,2,0.05,10,18,6,Nova Systems
+ORD-00528,2025-04-19,CUST-0061,Tamil Nadu,Corporate,P009,PowerMax 650W,Components,5899,4210,5,0.0,65,28,4,VoltEdge
+ORD-00735,2025-10-03,CUST-0261,Tamil Nadu,Corporate,P003,WorkMate 15,Laptops,55999,44200,2,0.05,47,18,3,Orbit Tech
+ORD-00525,2025-11-22,CUST-0110,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,3,0.08,33,22,7,NetAxis
+ORD-00103,2025-12-31,CUST-0236,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,1,0.08,83,28,10,Silicon Hub
+ORD-00222,2025-12-07,CUST-0172,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,2,0.05,57,28,13,Silicon Hub
+ORD-00274,2025-11-17,CUST-0305,Telangana,Retail,P004,Fusion Mouse,Accessories,1299,610,1,0.03,121,38,11,PeriWorks
+ORD-00720,2025-04-11,CUST-0255,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,5,0.08,93,28,13,Silicon Hub
+ORD-00319,2025-05-04,CUST-0010,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.05,105,38,8,PeriWorks
+ORD-00644,2025-02-18,CUST-0216,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,2,0.1,34,28,5,Silicon Hub
+ORD-00092,2025-07-11,CUST-0244,Kerala,Corporate,P009,PowerMax 650W,Components,5899,4210,6,0.1,44,28,10,VoltEdge
+ORD-00592,2025-06-26,CUST-0140,Karnataka,Retail,P012,Vault HDD 4TB,Storage,8299,6140,2,0.08,54,25,3,DataForge
+ORD-00532,2025-09-08,CUST-0097,Telangana,Online,P012,Vault HDD 4TB,Storage,8299,6140,3,0.03,65,25,9,DataForge
+ORD-00191,2025-05-27,CUST-0085,Tamil Nadu,Corporate,P002,ApexBook Pro,Laptops,84999,66800,1,0.05,113,18,3,Nova Systems
+ORD-00085,2025-04-06,CUST-0063,Karnataka,Online,P001,ApexBook 14,Laptops,64999,51200,3,0.03,45,18,8,Nova Systems
+ORD-00600,2025-11-10,CUST-0010,Telangana,Retail,P008,CoreX 32GB RAM,Components,7499,5580,6,0.05,48,28,8,Silicon Hub
+ORD-00304,2025-11-22,CUST-0122,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.1,107,38,8,PeriWorks
+ORD-00557,2025-03-19,CUST-0035,Karnataka,Online,P009,PowerMax 650W,Components,5899,4210,2,0.12,61,28,8,VoltEdge
+ORD-00331,2025-02-10,CUST-0089,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,5,0.05,57,22,8,NetAxis
+ORD-00766,2025-11-20,CUST-0157,Karnataka,Retail,P001,ApexBook 14,Laptops,64999,51200,1,0.08,109,18,7,Nova Systems
+ORD-00273,2025-05-23,CUST-0150,Kerala,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.0,43,28,8,Silicon Hub
+ORD-00199,2025-02-08,CUST-0054,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,2,0.08,81,38,12,Vision Labs
+ORD-00546,2025-09-09,CUST-0167,Karnataka,Corporate,P014,MeshWave Duo,Networking,8999,6290,3,0.05,120,22,11,NetAxis
+ORD-00695,2025-04-07,CUST-0177,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,6,0.08,71,25,13,DataForge
+ORD-00501,2025-05-20,CUST-0073,Kerala,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,1,0.0,59,28,6,Silicon Hub
+ORD-00433,2025-04-29,CUST-0218,Telangana,Corporate,P014,MeshWave Duo,Networking,8999,6290,5,0.0,12,22,14,NetAxis
+ORD-00682,2025-02-15,CUST-0220,Karnataka,Online,P014,MeshWave Duo,Networking,8999,6290,6,0.05,92,22,7,NetAxis
+ORD-00713,2025-12-30,CUST-0294,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,5,0.0,89,38,5,PeriWorks
+ORD-00308,2025-02-28,CUST-0060,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,6,0.0,34,28,11,Silicon Hub
+ORD-00233,2025-03-05,CUST-0127,Karnataka,Corporate,P015,SwitchHub 8P,Networking,3799,2470,1,0.0,61,22,6,NetAxis
+ORD-00349,2025-11-17,CUST-0032,Tamil Nadu,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,4,0.0,121,25,9,DataForge
+ORD-00555,2025-05-31,CUST-0052,Telangana,Online,P010,Swift SSD 1TB,Storage,6999,4970,3,0.03,24,25,5,DataForge
+ORD-00524,2025-05-04,CUST-0140,Kerala,Retail,P002,ApexBook Pro,Laptops,84999,66800,2,0.03,81,18,10,Nova Systems
+ORD-00114,2025-01-01,CUST-0163,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,1,0.05,99,22,9,NetAxis
+ORD-00123,2025-11-30,CUST-0076,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,5,0.05,62,38,4,PeriWorks
+ORD-00255,2025-09-16,CUST-0052,Telangana,Corporate,P004,Fusion Mouse,Accessories,1299,610,1,0.08,13,38,5,PeriWorks
+ORD-00526,2025-11-27,CUST-0137,Karnataka,Online,P002,ApexBook Pro,Laptops,84999,66800,2,0.1,79,18,12,Nova Systems
+ORD-00030,2025-11-26,CUST-0063,Kerala,Corporate,P009,PowerMax 650W,Components,5899,4210,1,0.03,65,28,8,VoltEdge
+ORD-00602,2025-05-23,CUST-0021,Karnataka,Online,P013,LinkPro Router,Networking,4499,2940,2,0.1,19,22,5,NetAxis
+ORD-00129,2025-11-04,CUST-0137,Tamil Nadu,Corporate,P001,ApexBook 14,Laptops,64999,51200,2,0.05,37,18,7,Nova Systems
+ORD-00603,2025-02-27,CUST-0292,Karnataka,Online,P012,Vault HDD 4TB,Storage,8299,6140,1,0.05,51,25,11,DataForge
+ORD-00068,2025-04-22,CUST-0228,Karnataka,Retail,P004,Fusion Mouse,Accessories,1299,610,1,0.12,78,38,3,PeriWorks
+ORD-00148,2025-12-18,CUST-0155,Tamil Nadu,,P003,WorkMate 15,Laptops,55999,44200,1,0.12,99,18,14,Orbit Tech
+ORD-00132,2025-10-19,CUST-0234,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,4,0.08,75,28,12,Silicon Hub
+ORD-00661,2025-08-11,CUST-0111,Karnataka,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.1,60,18,13,Orbit Tech
+ORD-00593,2025-05-22,CUST-0304,Karnataka,Retail,P010,Swift SSD 1TB,Storage,6999,4970,2,0.03,17,25,4,DataForge
+ORD-00418,2025-06-16,CUST-0082,Kerala,Retail,P006,Vision HD Webcam,Accessories,3299,1850,5,0.0,19,38,11,Vision Labs
+ORD-00032,2025-10-06,CUST-0186,Kerala,Online,P008,CoreX 32GB RAM,Components,7499,5580,5,0.0,108,28,4,Silicon Hub
+ORD-00190,2025-03-14,CUST-0209,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,2,0.0,83,38,13,Vision Labs
+ORD-00345,2025-09-11,CUST-0125,Karnataka,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,2,0.03,78,38,3,PeriWorks
+ORD-00118,2025-09-08,CUST-0078,Karnataka,Corporate,P003,WorkMate 15,Laptops,55999,44200,1,0.05,104,18,8,Orbit Tech
+ORD-00402,2025-12-04,CUST-0292,Tamil Nadu,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,6,0.1,77,25,14,DataForge
+ORD-00461,2025-10-20,CUST-0127,Karnataka,Retail,P004,Fusion Mouse,Accessories,1299,610,4,0.0,69,38,12,PeriWorks
+ORD-00612,2025-07-07,CUST-0317,Telangana,Online,P004,Fusion Mouse,Accessories,1299,610,1,0.12,43,38,11,PeriWorks
+ORD-00169,2025-05-19,CUST-0043,Tamil Nadu,Corporate,P001,ApexBook 14,Laptops,64999,51200,1,0.08,36,18,13,Nova Systems
+ORD-00024,2025-10-15,CUST-0246,Telangana,Retail,P010,Swift SSD 1TB,Storage,6999,4970,6,0.0,45,25,5,DataForge
+ORD-00663,2025-06-11,CUST-0014,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,4,0.05,119,22,10,NetAxis
+ORD-00158,2025-06-13,CUST-0180,Karnataka,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,6,0.08,63,25,6,DataForge
+ORD-00689,2025-08-03,CUST-0168,Telangana,Retail,P005,TypePro Keyboard,Accessories,2499,1320,6,0.1,106,38,3,PeriWorks
+ORD-00344,2025-01-25,CUST-0174,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,4,0.03,80,38,6,PeriWorks
+ORD-00534,2025-06-27,CUST-0026,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,6,0.08,86,28,13,Silicon Hub
+ORD-00456,2025-07-08,CUST-0209,Telangana,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.0,73,38,7,PeriWorks
+ORD-00028,2025-10-28,CUST-0212,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,3,0.03,76,38,7,PeriWorks
+ORD-00711,2025-05-14,CUST-0087,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,4,0.08,98,28,3,Silicon Hub
+ORD-00029,2025-04-10,CUST-0022,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,2,0.0,119,22,12,NetAxis
+ORD-00053,2025-04-15,CUST-0017,Karnataka,Retail,P014,MeshWave Duo,Networking,8999,6290,5,0.05,102,22,4,NetAxis
+ORD-00307,2025-11-17,CUST-0143,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,1,0.12,51,28,7,Silicon Hub
+ORD-00517,2025-02-25,CUST-0142,Tamil Nadu,Corporate,P009,PowerMax 650W,Components,5899,4210,3,0.1,70,28,3,VoltEdge
+ORD-00021,2025-02-03,CUST-0215,Telangana,,P011,Swift SSD 2TB,Storage,11999,8820,3,0.05,91,25,8,DataForge
+ORD-00351,2025-10-26,CUST-0089,Telangana,Online,P013,LinkPro Router,Networking,4499,2940,1,0.0,56,22,6,NetAxis
+ORD-00629,2025-10-04,CUST-0141,Karnataka,Online,P009,PowerMax 650W,Components,5899,4210,4,0.1,41,28,6,VoltEdge
+ORD-00235,2025-02-22,CUST-0266,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,2,0.05,25,38,11,PeriWorks
+ORD-00719,2025-12-31,CUST-0112,Karnataka,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,2,0.03,31,25,12,DataForge
+ORD-00413,2025-12-17,CUST-0123,Telangana,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,3,0.1,28,28,5,Silicon Hub
+ORD-00067,2025-10-20,CUST-0028,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,1,0.05,104,28,13,Silicon Hub
+ORD-00480,2025-08-07,CUST-0042,Telangana,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.08,55,38,5,PeriWorks
+ORD-00511,2025-04-02,CUST-0303,,Retail,P008,CoreX 32GB RAM,Components,7499,5580,1,0.03,15,28,8,Silicon Hub
+ORD-00514,2025-06-10,CUST-0169,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,4,0.0,85,25,4,DataForge
+ORD-00671,2025-07-25,CUST-0054,Tamil Nadu,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.05,57,18,11,Orbit Tech
+ORD-00376,2025-08-24,CUST-0211,Karnataka,Corporate,P009,PowerMax 650W,Components,5899,4210,3,0.08,50,28,12,VoltEdge
+ORD-00640,2025-12-21,CUST-0097,Tamil Nadu,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,4,0.08,10,28,14,Silicon Hub
+ORD-00647,2025-03-18,CUST-0218,Telangana,Online,P008,CoreX 32GB RAM,Components,7499,5580,1,0.0,33,28,8,Silicon Hub
+ORD-00177,2025-03-05,CUST-0090,Tamil Nadu,Retail,P002,ApexBook Pro,Laptops,84999,66800,3,0.05,114,18,3,Nova Systems
+ORD-00559,2025-11-09,CUST-0057,Kerala,Retail,P001,ApexBook 14,Laptops,64999,51200,2,0.0,121,18,5,Nova Systems
+ORD-00183,2025-11-26,CUST-0313,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,6,0.1,85,38,8,Vision Labs
+ORD-00386,2025-04-06,CUST-0268,Tamil Nadu,Online,P002,ApexBook Pro,Laptops,84999,66800,1,0.0,100,18,14,Nova Systems
+ORD-00727,2025-10-02,CUST-0016,Karnataka,Retail,P011,Swift SSD 2TB,Storage,11999,8820,2,0.0,29,25,3,DataForge
+ORD-00363,2025-10-03,CUST-0265,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,6,0.03,69,25,8,DataForge
+ORD-00500,2025-08-16,CUST-0002,Kerala,Retail,P005,TypePro Keyboard,Accessories,2499,1320,1,0.0,45,38,3,PeriWorks
+ORD-00583,2025-06-18,CUST-0088,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.0,58,25,9,DataForge
+ORD-00715,2025-08-20,CUST-0050,Telangana,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.08,53,18,4,Orbit Tech
+ORD-00334,2025-06-17,CUST-0309,Telangana,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,3,0.1,47,28,6,Silicon Hub
+ORD-00001,2025-06-30,CUST-0059,Karnataka,Corporate,P003,WorkMate 15,Laptops,55999,44200,2,0.03,111,18,14,Orbit Tech
+ORD-00261,2025-12-08,CUST-0126,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,6,0.12,33,25,7,DataForge
+ORD-00391,2025-03-13,CUST-0301,Karnataka,Online,P015,SwitchHub 8P,Networking,3799,2470,3,0.03,36,22,6,NetAxis
+ORD-00708,2025-07-07,CUST-0177,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,2,0.03,68,25,6,DataForge
+ORD-00303,2025-03-13,CUST-0234,Telangana,Online,P006,Vision HD Webcam,Accessories,3299,1850,5,0.0,67,38,8,Vision Labs
+ORD-00538,2025-07-19,CUST-0196,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,5,0.08,81,28,11,Silicon Hub
+ORD-00291,2025-09-22,CUST-0220,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.03,112,38,3,PeriWorks
+ORD-00533,2025-06-16,CUST-0177,Kerala,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,3,0.05,92,28,5,Silicon Hub
+ORD-00208,2025-01-10,CUST-0163,Kerala,Retail,P013,LinkPro Router,Networking,4499,2940,2,0.05,71,22,8,NetAxis
+ORD-00248,2025-03-29,CUST-0002,Telangana,Retail,P012,Vault HDD 4TB,Storage,8299,6140,5,0.05,103,25,5,DataForge
+ORD-00558,2025-11-11,CUST-0085,Karnataka,Retail,P002,ApexBook Pro,Laptops,84999,66800,2,0.0,77,18,12,Nova Systems
+ORD-00143,2025-06-14,CUST-0010,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,2,0.08,91,38,12,Vision Labs
+ORD-00642,2025-07-14,CUST-0311,Tamil Nadu,Retail,P010,Swift SSD 1TB,Storage,6999,4970,1,0.1,93,25,12,DataForge
+ORD-00627,2025-12-10,CUST-0008,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,2,0.05,40,28,10,Silicon Hub
+ORD-00031,2025-01-06,CUST-0090,Kerala,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.0,109,18,4,Orbit Tech
+ORD-00259,2025-07-23,CUST-0275,Kerala,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,2,0.05,45,28,7,Silicon Hub
+ORD-00390,2025-07-23,CUST-0140,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,1,0.03,39,28,13,Silicon Hub
+ORD-00101,2025-06-11,CUST-0176,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,2,0.03,42,28,13,VoltEdge
+ORD-00016,2025-06-30,CUST-0088,Telangana,Online,P011,Swift SSD 2TB,Storage,11999,8820,5,0.0,94,25,11,DataForge
+ORD-00414,2025-01-14,CUST-0300,Kerala,Online,P012,Vault HDD 4TB,Storage,8299,6140,1,0.05,76,25,13,DataForge
+ORD-00529,2025-10-24,CUST-0301,Kerala,Online,P010,Swift SSD 1TB,Storage,6999,4970,3,0.03,29,25,12,DataForge
+ORD-00574,2025-03-28,CUST-0009,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,5,0.0,36,28,13,Silicon Hub
+ORD-00768,2025-01-19,CUST-0141,Karnataka,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.08,85,38,12,PeriWorks
+ORD-00434,2025-04-01,CUST-0168,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,5,0.08,69,28,11,Silicon Hub
+ORD-00275,2025-05-07,CUST-0070,Telangana,Retail,P011,Swift SSD 2TB,Storage,11999,8820,5,0.08,24,25,14,DataForge
+ORD-00482,2025-06-04,CUST-0098,Telangana,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.0,95,25,6,DataForge
+ORD-00083,2025-11-16,CUST-0209,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,6,0.12,84,28,4,Silicon Hub
+ORD-00674,2025-07-28,CUST-0016,Karnataka,Retail,P011,Swift SSD 2TB,Storage,11999,8820,2,0.08,48,25,7,DataForge
+ORD-00173,2025-10-04,CUST-0001,Telangana,Online,P007,CoreX 16GB RAM,Components,4199,3120,4,0.08,8,28,14,Silicon Hub
+ORD-00159,2025-05-21,CUST-0149,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,3,0.05,24,28,8,VoltEdge
+ORD-00453,2025-10-29,CUST-0150,Karnataka,Retail,P003,WorkMate 15,Laptops,55999,44200,3,0.0,72,18,13,Orbit Tech
+ORD-00758,2025-03-19,CUST-0123,Karnataka,,P009,PowerMax 650W,Components,5899,4210,5,0.1,24,28,3,VoltEdge
+ORD-00543,2025-03-05,CUST-0098,Karnataka,Corporate,P009,PowerMax 650W,Components,5899,4210,2,0.1,63,28,8,VoltEdge
+ORD-00698,2025-10-15,CUST-0071,Kerala,Retail,P005,TypePro Keyboard,Accessories,2499,1320,6,0.03,100,38,3,PeriWorks
+ORD-00225,2025-06-25,CUST-0246,Tamil Nadu,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,4,0.0,103,25,11,DataForge
+ORD-00385,2025-08-03,CUST-0282,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,6,0.08,30,22,8,NetAxis
+ORD-00048,2025-05-31,CUST-0105,Kerala,Retail,P006,Vision HD Webcam,Accessories,3299,1850,5,0.03,118,38,12,Vision Labs
+ORD-00023,2025-02-27,CUST-0102,Kerala,Retail,P013,LinkPro Router,Networking,4499,2940,5,0.05,117,22,4,NetAxis
+ORD-00742,2025-11-12,CUST-0129,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,5,0.0,73,38,3,PeriWorks
+ORD-00658,2025-03-30,CUST-0289,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,1,0.12,103,22,10,NetAxis
+ORD-00120,2025-07-02,CUST-0194,Tamil Nadu,Corporate,P014,MeshWave Duo,Networking,8999,6290,6,0.12,84,22,4,NetAxis
+ORD-00669,2025-10-19,CUST-0078,Karnataka,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,2,0.05,114,28,14,Silicon Hub
+ORD-00610,2025-02-01,CUST-0292,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.0,44,38,3,PeriWorks
+ORD-00750,2025-10-06,CUST-0206,Tamil Nadu,Retail,P003,WorkMate 15,Laptops,55999,44200,3,0.05,43,18,14,Orbit Tech
+ORD-00604,2025-04-19,CUST-0093,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,1,0.03,23,28,10,Silicon Hub
+ORD-00505,2025-05-25,CUST-0231,Karnataka,Online,P007,CoreX 16GB RAM,Components,4199,3120,4,0.05,54,28,3,Silicon Hub
+ORD-00441,2025-01-09,CUST-0080,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.0,61,28,4,Silicon Hub
+ORD-00220,2025-03-06,CUST-0066,Tamil Nadu,Online,P001,ApexBook 14,Laptops,64999,51200,3,0.12,27,18,10,Nova Systems
+ORD-00207,2025-06-18,CUST-0038,Kerala,Retail,P006,Vision HD Webcam,Accessories,3299,1850,1,0.08,80,38,11,Vision Labs
+ORD-00074,2025-05-11,CUST-0012,Karnataka,Retail,P009,PowerMax 650W,Components,5899,4210,6,0.05,52,28,4,VoltEdge
+ORD-00703,2025-10-01,CUST-0253,Telangana,Online,P002,ApexBook Pro,Laptops,84999,66800,2,0.1,60,18,9,Nova Systems
+ORD-00313,2025-10-26,CUST-0092,Karnataka,Corporate,P009,PowerMax 650W,Components,5899,4210,6,0.08,69,28,14,VoltEdge
+ORD-00281,2025-12-21,CUST-0189,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.05,40,28,5,Silicon Hub
+ORD-00221,2025-04-08,CUST-0114,Tamil Nadu,Retail,P015,SwitchHub 8P,Networking,3799,2470,6,0.0,62,22,4,NetAxis
+ORD-00548,2025-02-27,CUST-0285,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,2,0.03,81,25,8,DataForge
+ORD-00188,2025-11-30,CUST-0266,Telangana,Retail,P004,Fusion Mouse,Accessories,1299,610,4,0.05,31,38,8,PeriWorks
+ORD-00268,2025-09-14,CUST-0239,Karnataka,Online,P010,Swift SSD 1TB,Storage,6999,4970,3,0.05,88,25,3,DataForge
+ORD-00033,2025-02-20,CUST-0026,Tamil Nadu,Online,P003,WorkMate 15,Laptops,55999,44200,2,0.1,107,18,7,Orbit Tech
+ORD-00617,2025-04-02,CUST-0134,Telangana,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,1,0.0,57,25,6,DataForge
+ORD-00170,2025-06-09,CUST-0320,Tamil Nadu,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.0,96,18,7,Orbit Tech
+ORD-00521,2025-10-19,CUST-0297,Tamil Nadu,Online,P001,ApexBook 14,Laptops,64999,51200,3,0.0,125,18,8,Nova Systems
+ORD-00411,2025-11-10,CUST-0239,Kerala,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,5,0.03,78,28,6,Silicon Hub
+ORD-00457,2025-10-10,CUST-0196,Karnataka,Retail,P010,Swift SSD 1TB,Storage,6999,4970,5,0.08,50,25,13,DataForge
+ORD-00466,2025-10-09,CUST-0198,Tamil Nadu,Online,P015,SwitchHub 8P,Networking,3799,2470,5,0.0,22,22,13,NetAxis
+ORD-00123,2025-11-30,CUST-0076,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,5,0.05,62,38,4,PeriWorks
+ORD-00007,2025-10-03,CUST-0267,Tamil Nadu,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,3,0.0,87,38,5,PeriWorks
+ORD-00099,2025-01-02,CUST-0085,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,4,0.05,103,22,11,NetAxis
+ORD-00507,2025-12-31,CUST-0230,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,1,0.0,44,38,8,PeriWorks
+ORD-00011,2025-01-24,CUST-0294,Kerala,Online,P004,Fusion Mouse,Accessories,1299,610,6,0.03,85,38,6,PeriWorks
+ORD-00388,2025-12-04,CUST-0266,Karnataka,Online,P014,MeshWave Duo,Networking,8999,6290,6,0.05,24,22,9,NetAxis
+ORD-00250,2025-03-22,CUST-0132,Telangana,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.05,14,38,11,PeriWorks
+ORD-00519,2025-11-24,CUST-0296,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,3,0.05,41,38,14,PeriWorks
+ORD-00131,2025-03-29,CUST-0282,Telangana,Retail,P014,MeshWave Duo,Networking,8999,6290,6,0.05,78,22,11,NetAxis
+ORD-00041,2025-01-09,CUST-0063,Tamil Nadu,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.0,106,18,5,Orbit Tech
+ORD-00215,2025-01-26,CUST-0093,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.12,56,28,6,Silicon Hub
+ORD-00685,2025-12-23,CUST-0056,Tamil Nadu,Online,P005,TypePro Keyboard,Accessories,2499,1320,4,0.0,112,38,14,PeriWorks
+ORD-00166,2025-12-07,CUST-0296,Telangana,Online,P004,Fusion Mouse,Accessories,1299,610,6,0.1,39,38,14,PeriWorks
+ORD-00595,2025-01-01,CUST-0305,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,1,0.0,67,38,9,Vision Labs
+ORD-00734,2025-12-08,CUST-0188,Telangana,Retail,P015,SwitchHub 8P,Networking,3799,2470,2,0.12,55,22,11,NetAxis
+ORD-00614,2025-10-12,CUST-0115,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.1,41,38,9,PeriWorks
+ORD-00755,2025-06-15,CUST-0125,Tamil Nadu,Corporate,P014,MeshWave Duo,Networking,8999,6290,6,0.0,86,22,10,NetAxis
+ORD-00732,2025-10-10,CUST-0207,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,1,0.05,24,38,14,PeriWorks
+ORD-00566,2025-09-06,CUST-0220,Karnataka,Retail,P015,SwitchHub 8P,Networking,3799,2470,3,0.03,73,22,3,NetAxis
+ORD-00202,2025-08-15,CUST-0108,Telangana,Online,P010,Swift SSD 1TB,Storage,6999,4970,1,0.0,10,25,11,DataForge
+ORD-00704,2025-12-07,CUST-0059,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,5,0.08,16,28,13,Silicon Hub
+ORD-00497,2025-05-26,CUST-0104,Karnataka,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,5,0.1,46,38,12,PeriWorks
+ORD-00484,2025-02-20,CUST-0155,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,4,0.0,85,38,6,Vision Labs
+ORD-00515,2025-05-27,CUST-0180,Kerala,Online,P007,CoreX 16GB RAM,Components,4199,3120,4,0.05,50,28,13,Silicon Hub
+ORD-00246,2025-10-01,CUST-0261,Tamil Nadu,Corporate,P003,WorkMate 15,Laptops,55999,44200,3,0.03,91,18,9,Orbit Tech
+ORD-00243,2025-04-21,CUST-0202,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.05,78,38,14,Vision Labs
+ORD-00422,2025-01-14,CUST-0012,Kerala,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.0,74,28,11,Silicon Hub
+ORD-00623,2025-11-05,CUST-0237,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,6,0.12,52,38,11,Vision Labs
+ORD-00019,2025-05-16,CUST-0217,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,1,0.0,42,28,4,Silicon Hub
+ORD-00619,2025-08-08,CUST-0020,Tamil Nadu,Corporate,P009,PowerMax 650W,Components,5899,4210,3,0.0,48,28,7,VoltEdge
+ORD-00359,2025-01-29,CUST-0224,Kerala,Retail,P008,CoreX 32GB RAM,Components,7499,5580,3,0.0,44,28,3,Silicon Hub
+ORD-00198,2025-07-05,CUST-0113,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,3,0.08,59,28,9,Silicon Hub
+ORD-00740,2025-04-23,CUST-0213,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,3,0.08,65,25,13,DataForge
+ORD-00737,2025-01-19,CUST-0152,Kerala,Online,P004,Fusion Mouse,Accessories,1299,610,3,0.05,21,38,12,PeriWorks
+ORD-00580,2025-12-21,CUST-0158,Telangana,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.0,59,25,13,DataForge
+ORD-00544,2025-07-09,CUST-0312,Tamil Nadu,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,2,0.05,39,38,14,PeriWorks
+ORD-00502,2025-08-28,CUST-0221,Kerala,Corporate,P015,SwitchHub 8P,Networking,3799,2470,1,0.08,12,22,11,NetAxis
+ORD-00346,2025-12-22,CUST-0040,Kerala,Retail,P009,PowerMax 650W,Components,5899,4210,3,0.05,65,28,13,VoltEdge
+ORD-00321,2025-11-20,CUST-0184,Telangana,Retail,P006,Vision HD Webcam,Accessories,3299,1850,1,0.0,52,38,11,Vision Labs
+ORD-00462,2025-10-22,CUST-0094,Kerala,Online,P002,ApexBook Pro,Laptops,84999,66800,1,0.1,95,18,9,Nova Systems
+ORD-00760,2025-04-08,CUST-0201,Tamil Nadu,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,2,0.12,25,25,5,DataForge
+ORD-00570,2025-11-20,CUST-0123,Kerala,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,6,0.1,66,25,11,DataForge
+ORD-00472,2025-11-24,CUST-0291,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,1,0.03,96,25,12,DataForge
+ORD-00107,2025-09-21,CUST-0274,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,5,0.03,34,28,5,VoltEdge
+ORD-00195,2025-12-23,CUST-0122,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,6,0.05,68,28,10,Silicon Hub
+ORD-00335,2025-11-16,CUST-0046,Tamil Nadu,Corporate,P015,SwitchHub 8P,Networking,3799,2470,1,0.05,43,22,6,NetAxis
+ORD-00003,2025-12-23,CUST-0217,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,5,0.1,130,38,12,Vision Labs
+ORD-00327,2025-03-25,CUST-0243,Telangana,Online,P001,ApexBook 14,Laptops,64999,51200,1,0.12,18,18,12,Nova Systems
+ORD-00590,2025-12-20,CUST-0120,Kerala,Retail,P009,PowerMax 650W,Components,5899,4210,4,0.05,57,28,11,VoltEdge
+ORD-00368,2025-03-19,CUST-0040,Karnataka,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,4,0.05,70,38,11,PeriWorks
+ORD-00218,2025-10-09,CUST-0155,Tamil Nadu,Retail,P015,SwitchHub 8P,Networking,3799,2470,5,0.05,68,22,5,NetAxis
+ORD-00058,2025-10-16,CUST-0177,Kerala,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.1,112,38,4,Vision Labs
+ORD-00257,2025-10-30,CUST-0034,Karnataka,Corporate,P003,WorkMate 15,Laptops,55999,44200,2,0.1,87,18,11,Orbit Tech
+ORD-00585,2025-02-26,CUST-0181,Karnataka,Online,P008,CoreX 32GB RAM,Components,7499,5580,6,0.0,54,28,14,Silicon Hub
+ORD-00288,2025-04-21,CUST-0103,Karnataka,Online,P012,Vault HDD 4TB,Storage,8299,6140,1,0.05,92,25,9,DataForge
+ORD-00686,2025-12-05,CUST-0007,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,6,0.03,30,38,10,PeriWorks
+ORD-00051,2025-02-24,CUST-0204,Kerala,Retail,P013,LinkPro Router,Networking,4499,2940,5,0.05,112,22,4,NetAxis
+ORD-00383,2025-07-30,CUST-0206,Kerala,Online,P013,LinkPro Router,Networking,4499,2940,6,0.05,44,22,5,NetAxis
+ORD-00354,2025-07-29,CUST-0138,Telangana,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,4,0.05,74,38,12,PeriWorks
+ORD-00151,2025-03-04,CUST-0219,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,5,0.1,17,28,7,Silicon Hub
+ORD-00306,2025-01-30,CUST-0045,Tamil Nadu,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,3,0.08,99,38,6,PeriWorks
+ORD-00210,2025-03-19,CUST-0111,Telangana,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.0,95,18,5,Orbit Tech
+ORD-00077,2025-07-22,CUST-0087,Tamil Nadu,Corporate,P014,MeshWave Duo,Networking,8999,6290,6,0.05,90,22,12,NetAxis
+ORD-00508,2025-12-13,CUST-0170,Karnataka,Retail,P002,ApexBook Pro,Laptops,84999,66800,2,0.1,88,18,9,Nova Systems
+ORD-00572,2025-04-13,CUST-0033,Telangana,Corporate,P015,SwitchHub 8P,Networking,3799,2470,5,0.08,68,22,12,NetAxis
+ORD-00292,2025-11-19,CUST-0050,Karnataka,Online,P001,ApexBook 14,Laptops,64999,51200,1,0.05,23,18,7,Nova Systems
+ORD-00493,2025-11-02,CUST-0189,Kerala,Retail,P010,Swift SSD 1TB,Storage,6999,4970,6,0.0,35,25,10,DataForge
+ORD-00091,2025-01-04,CUST-0055,Karnataka,Corporate,P009,PowerMax 650W,Components,5899,4210,2,0.03,50,28,11,VoltEdge
+ORD-00179,2025-11-11,CUST-0173,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,4,0.08,73,22,9,NetAxis
+ORD-00616,2025-01-18,CUST-0181,Tamil Nadu,Online,P014,MeshWave Duo,Networking,8999,6290,3,0.05,110,22,14,NetAxis
+ORD-00194,2025-08-21,CUST-0296,Telangana,Online,P014,MeshWave Duo,Networking,8999,6290,2,0.08,72,22,5,NetAxis
+ORD-00485,2025-05-09,CUST-0302,Kerala,Online,P014,MeshWave Duo,Networking,8999,6290,5,0.12,127,22,4,NetAxis
+ORD-00136,2025-06-10,CUST-0042,Kerala,Retail,P006,Vision HD Webcam,Accessories,3299,1850,5,0.0,93,38,3,Vision Labs
+ORD-00328,2025-10-28,CUST-0235,Telangana,Online,P005,TypePro Keyboard,Accessories,2499,1320,4,0.08,89,38,13,PeriWorks
+ORD-00254,2025-12-16,CUST-0129,Kerala,Online,P003,WorkMate 15,Laptops,55999,44200,2,0.0,89,18,6,Orbit Tech
+ORD-00651,2025-11-13,CUST-0153,Kerala,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.05,50,25,8,DataForge
+ORD-00364,2025-05-15,CUST-0098,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,5,0.03,8,28,12,Silicon Hub
+ORD-00465,2025-06-04,CUST-0121,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,6,0.08,20,28,3,VoltEdge
+ORD-00026,2025-07-27,CUST-0082,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,6,0.1,79,38,6,PeriWorks
+ORD-00005,2025-03-19,CUST-0220,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,3,0.0,50,28,8,Silicon Hub
+ORD-00249,2025-11-08,CUST-0045,Kerala,Retail,P008,CoreX 32GB RAM,Components,7499,5580,2,0.0,55,28,7,Silicon Hub
+ORD-00562,2025-11-30,CUST-0126,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,2,0.08,118,22,5,NetAxis
+ORD-00102,2025-10-12,CUST-0259,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,3,0.12,101,38,9,Vision Labs
+ORD-00152,2025-09-09,CUST-0241,Tamil Nadu,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,1,0.08,120,25,9,DataForge
+ORD-00736,2025-03-16,CUST-0061,Kerala,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,6,0.05,78,38,9,PeriWorks
+ORD-00420,2025-03-16,CUST-0083,Karnataka,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.05,76,28,11,Silicon Hub
+ORD-00289,2025-10-21,CUST-0136,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,4,0.03,72,38,6,Vision Labs
+ORD-00270,2025-12-09,CUST-0265,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,6,0.03,53,22,5,NetAxis
+ORD-00540,2025-10-26,CUST-0196,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,2,0.05,79,28,13,Silicon Hub
+ORD-00470,2025-06-27,CUST-0079,Tamil Nadu,Online,P009,PowerMax 650W,Components,5899,4210,1,0.1,9,28,13,VoltEdge
+ORD-00060,2025-08-26,CUST-0220,Karnataka,Corporate,P003,WorkMate 15,Laptops,55999,44200,1,0.0,105,18,8,Orbit Tech
+ORD-00730,2025-06-18,CUST-0130,Telangana,Online,P008,CoreX 32GB RAM,Components,7499,5580,6,0.12,10,28,3,Silicon Hub
+ORD-00437,2025-04-06,CUST-0021,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,4,0.08,34,28,6,VoltEdge
+ORD-00080,2025-03-05,CUST-0193,Tamil Nadu,Corporate,P006,Vision HD Webcam,Accessories,3299,1850,2,0.0,108,38,3,Vision Labs
+ORD-00537,2025-11-20,CUST-0133,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,6,0.05,68,38,14,Vision Labs
+ORD-00421,2025-03-13,CUST-0245,Kerala,Retail,P012,Vault HDD 4TB,Storage,8299,6140,2,0.03,74,25,12,DataForge
+ORD-00399,2025-12-18,CUST-0132,Karnataka,Corporate,P014,MeshWave Duo,Networking,8999,6290,3,0.08,21,22,8,NetAxis
+ORD-00688,2025-04-10,CUST-0198,Kerala,Retail,P012,Vault HDD 4TB,Storage,8299,6140,4,0.1,40,25,6,DataForge
+ORD-00265,2025-05-24,CUST-0241,Tamil Nadu,Corporate,P002,ApexBook Pro,Laptops,84999,66800,1,0.1,105,18,3,Nova Systems
+ORD-00134,2025-06-04,CUST-0231,Tamil Nadu,Retail,P015,SwitchHub 8P,Networking,3799,2470,5,0.1,94,22,7,NetAxis
+ORD-00239,2025-07-20,CUST-0008,Telangana,Online,P014,MeshWave Duo,Networking,8999,6290,5,0.08,59,22,13,NetAxis
+ORD-00004,2025-03-05,CUST-0219,Telangana,Retail,P001,ApexBook 14,Laptops,64999,51200,2,0.08,52,18,13,Nova Systems
+ORD-00284,2025-04-05,CUST-0290,Kerala,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,2,0.05,18,25,7,DataForge
+ORD-00568,2025-04-11,CUST-0316,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,3,0.05,21,22,11,NetAxis
+ORD-00622,2025-08-09,CUST-0144,Kerala,Retail,P010,Swift SSD 1TB,Storage,6999,4970,3,0.1,94,25,6,DataForge
+ORD-00352,2025-05-07,CUST-0096,Kerala,Retail,P009,PowerMax 650W,Components,5899,4210,4,0.0,60,28,13,VoltEdge
+ORD-00496,2025-07-28,CUST-0165,Tamil Nadu,Corporate,P003,WorkMate 15,Laptops,55999,44200,1,0.0,65,18,4,Orbit Tech
+ORD-00404,2025-11-30,CUST-0224,Karnataka,Online,P007,CoreX 16GB RAM,Components,4199,3120,1,0.05,83,28,9,Silicon Hub
+ORD-00513,2025-03-06,CUST-0034,Kerala,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,2,0.05,69,25,4,DataForge
+ORD-00333,2025-07-21,CUST-0134,Karnataka,Retail,P005,TypePro Keyboard,Accessories,2499,1320,1,0.03,88,38,12,PeriWorks
+ORD-00369,2025-11-06,CUST-0169,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,5,0.03,50,22,9,NetAxis
+ORD-00723,2025-11-03,CUST-0079,Telangana,Online,P006,Vision HD Webcam,Accessories,3299,1850,3,0.05,21,38,3,Vision Labs
+ORD-00680,2025-12-04,CUST-0033,Karnataka,Online,P005,TypePro Keyboard,Accessories,2499,1320,1,0.1,116,38,7,PeriWorks
+ORD-00115,2025-04-17,CUST-0192,Karnataka,Online,P012,Vault HDD 4TB,Storage,8299,6140,5,0.03,123,25,5,DataForge
+ORD-00300,2025-12-05,CUST-0311,Tamil Nadu,Corporate,P015,SwitchHub 8P,Networking,3799,2470,2,0.05,44,22,3,NetAxis
+ORD-00095,2025-10-29,CUST-0281,Karnataka,Corporate,P001,ApexBook 14,Laptops,64999,51200,1,0.05,44,18,14,Nova Systems
+ORD-00015,2025-12-06,CUST-0147,Telangana,Corporate,P015,SwitchHub 8P,Networking,3799,2470,1,0.08,119,22,6,NetAxis
+ORD-00459,2025-11-02,CUST-0045,Karnataka,Online,P009,PowerMax 650W,Components,5899,4210,1,0.1,26,28,6,VoltEdge
+ORD-00690,2025-07-12,CUST-0071,Kerala,Retail,P006,Vision HD Webcam,Accessories,3299,1850,2,0.05,33,38,13,Vision Labs
+ORD-00416,2025-12-24,CUST-0097,Tamil Nadu,Corporate,P009,PowerMax 650W,Components,5899,4210,2,0.03,38,28,5,VoltEdge
+ORD-00330,2025-09-23,CUST-0215,Kerala,Online,P002,ApexBook Pro,Laptops,84999,66800,2,0.0,103,18,12,Nova Systems
+ORD-00648,2025-05-18,CUST-0264,Telangana,Online,P001,ApexBook 14,Laptops,64999,51200,1,0.0,118,18,5,Nova Systems
+ORD-00373,2025-11-13,CUST-0282,Tamil Nadu,Online,P011,Swift SSD 2TB,Storage,11999,8820,4,0.08,109,25,10,DataForge
+ORD-00545,2025-08-11,CUST-0111,Tamil Nadu,Corporate,P013,LinkPro Router,Networking,4499,2940,2,0.05,30,22,14,NetAxis
+ORD-00197,2025-09-13,CUST-0297,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.1,65,28,6,Silicon Hub
+ORD-00744,2025-02-26,CUST-0012,Kerala,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,1,0.08,64,25,5,DataForge
+ORD-00452,2025-04-27,CUST-0134,Kerala,Corporate,P004,Fusion Mouse,Accessories,1299,610,5,0.03,75,38,10,PeriWorks
+ORD-00606,2025-11-26,CUST-0037,Telangana,Corporate,P002,ApexBook Pro,Laptops,84999,66800,1,0.03,74,18,8,Nova Systems
+ORD-00279,2025-07-09,CUST-0160,Telangana,Online,P011,Swift SSD 2TB,Storage,11999,8820,4,0.05,20,25,14,DataForge
+ORD-00285,2025-04-28,CUST-0219,Karnataka,Corporate,P004,Fusion Mouse,Accessories,1299,610,6,0.03,114,38,6,PeriWorks
+ORD-00551,2025-11-06,CUST-0105,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,1,0.08,38,38,8,PeriWorks
+ORD-00251,2025-06-16,CUST-0078,Tamil Nadu,Online,P015,SwitchHub 8P,Networking,3799,2470,5,0.05,56,22,14,NetAxis
+ORD-00348,2025-07-24,CUST-0267,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,1,0.08,8,25,13,DataForge
+ORD-00419,2025-12-01,CUST-0001,Karnataka,Retail,P006,Vision HD Webcam,Accessories,3299,1850,6,0.03,13,38,9,Vision Labs
+ORD-00474,2025-07-01,CUST-0175,Telangana,Corporate,P004,Fusion Mouse,Accessories,1299,610,5,0.1,59,38,5,PeriWorks
+ORD-00438,2025-05-12,CUST-0088,Kerala,Online,P012,Vault HDD 4TB,Storage,8299,6140,3,0.08,71,25,14,DataForge
+ORD-00426,2025-05-26,CUST-0178,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.08,104,25,9,DataForge
+ORD-00767,2025-07-09,CUST-0109,Kerala,Corporate,P004,Fusion Mouse,Accessories,1299,610,6,0.05,89,38,5,PeriWorks
+ORD-00295,2025-07-11,CUST-0237,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,3,0.03,15,38,5,PeriWorks
+ORD-00047,2025-04-20,CUST-0139,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,3,0.0,62,28,8,VoltEdge
+ORD-00392,2025-12-17,CUST-0092,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,2,0.08,44,28,6,VoltEdge
+ORD-00395,2025-11-12,CUST-0051,Kerala,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,4,0.05,105,25,10,DataForge
+ORD-00323,2025-09-02,CUST-0228,Telangana,Retail,P014,MeshWave Duo,Networking,8999,6290,1,0.08,49,22,9,NetAxis
+ORD-00309,2025-06-27,CUST-0133,Tamil Nadu,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.05,82,18,11,Orbit Tech
+ORD-00618,2025-09-21,CUST-0213,Telangana,Online,P014,MeshWave Duo,Networking,8999,6290,5,0.05,105,22,5,NetAxis
+ORD-00205,2025-11-21,CUST-0061,Telangana,Retail,P015,SwitchHub 8P,Networking,3799,2470,6,0.05,83,22,4,NetAxis
+ORD-00468,2025-12-08,CUST-0080,Tamil Nadu,Online,P009,PowerMax 650W,Components,5899,4210,5,0.1,15,28,3,VoltEdge
+ORD-00045,2025-12-04,CUST-0103,Kerala,Online,P012,Vault HDD 4TB,Storage,8299,6140,1,0.12,133,25,12,DataForge
+ORD-00329,2025-11-07,CUST-0099,Tamil Nadu,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,5,0.1,9,25,8,DataForge
+ORD-00766,2025-11-20,CUST-0157,Karnataka,Retail,P001,ApexBook 14,Laptops,64999,51200,1,0.08,109,18,7,Nova Systems
+ORD-00302,2025-11-19,CUST-0152,Tamil Nadu,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,4,0.05,14,25,4,DataForge
+ORD-00174,2025-10-15,CUST-0313,Karnataka,Online,P002,ApexBook Pro,Laptops,84999,66800,1,0.03,117,18,5,Nova Systems
+ORD-00180,2025-10-22,CUST-0173,Karnataka,Retail,P005,TypePro Keyboard,Accessories,2499,1320,5,0.05,40,38,12,PeriWorks
+ORD-00192,2025-02-14,CUST-0148,Tamil Nadu,Corporate,P002,ApexBook Pro,Laptops,84999,66800,3,0.0,110,18,10,Nova Systems
+ORD-00287,2025-05-05,CUST-0078,Telangana,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,4,0.05,93,25,14,DataForge
+ORD-00064,2025-03-23,CUST-0292,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.08,83,25,4,DataForge
+ORD-00535,2025-10-01,CUST-0239,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,2,0.0,83,25,14,DataForge
+ORD-00481,2025-01-18,CUST-0162,Kerala,Retail,P002,ApexBook Pro,Laptops,84999,66800,3,0.08,92,18,12,Nova Systems
+ORD-00347,2025-10-07,CUST-0316,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,4,0.05,41,38,3,Vision Labs
+ORD-00656,2025-03-28,CUST-0163,Telangana,Retail,P013,LinkPro Router,Networking,4499,2940,5,0.0,9,22,7,NetAxis
+ORD-00635,2025-11-21,CUST-0227,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,5,0.08,14,28,12,Silicon Hub
+ORD-00362,2025-12-28,CUST-0049,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,3,0.1,13,28,4,Silicon Hub
+ORD-00428,2025-12-13,CUST-0173,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,5,0.03,23,28,13,Silicon Hub
+ORD-00322,2025-02-20,CUST-0218,Tamil Nadu,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,1,0.03,27,28,11,Silicon Hub
+ORD-00483,2025-10-17,CUST-0228,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,5,0.1,73,28,4,VoltEdge
+ORD-00010,2025-05-05,CUST-0010,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,4,0.05,114,28,14,Silicon Hub
+ORD-00236,2025-10-21,CUST-0261,Kerala,Retail,P011,Swift SSD 2TB,Storage,11999,8820,1,0.05,42,25,7,DataForge
+ORD-00168,2025-08-25,CUST-0132,Kerala,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,3,0.0,50,38,9,PeriWorks
+ORD-00587,2025-10-14,CUST-0175,Tamil Nadu,Corporate,P001,ApexBook 14,Laptops,64999,51200,1,0.03,119,18,10,Nova Systems
+ORD-00353,2025-12-17,CUST-0068,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,1,0.08,120,25,8,DataForge
+ORD-00146,2025-04-13,CUST-0079,Telangana,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,2,0.0,73,28,3,Silicon Hub
+ORD-00409,2025-07-17,CUST-0258,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,4,0.1,88,38,7,PeriWorks
+ORD-00469,2025-07-19,CUST-0064,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,5,0.05,10,28,4,VoltEdge
+ORD-00710,2025-11-19,CUST-0153,Tamil Nadu,Retail,P009,PowerMax 650W,Components,5899,4210,1,0.03,40,28,5,VoltEdge
+ORD-00455,2025-04-16,CUST-0109,Tamil Nadu,Online,P009,PowerMax 650W,Components,5899,4210,1,0.05,27,28,6,VoltEdge
+ORD-00678,2025-01-01,CUST-0093,Tamil Nadu,Online,P001,ApexBook 14,Laptops,64999,51200,2,0.05,113,18,6,Nova Systems
+ORD-00264,2025-11-13,CUST-0008,Kerala,Online,P010,Swift SSD 1TB,Storage,6999,4970,6,0.0,91,25,10,DataForge
+ORD-00293,2025-12-01,CUST-0176,Telangana,Online,P012,Vault HDD 4TB,Storage,8299,6140,1,0.0,91,25,5,DataForge
+ORD-00423,2025-11-04,CUST-0279,Kerala,Online,P013,LinkPro Router,Networking,4499,2940,6,0.08,38,22,8,NetAxis
+ORD-00599,2025-10-09,CUST-0170,Kerala,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,2,0.03,52,25,8,DataForge
+ORD-00714,2025-02-21,CUST-0213,Telangana,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,6,0.0,34,25,8,DataForge
+ORD-00176,2025-10-21,CUST-0257,Telangana,Retail,P005,TypePro Keyboard,Accessories,2499,1320,5,0.05,45,38,9,PeriWorks
+ORD-00231,2025-07-23,CUST-0157,,Online,P012,Vault HDD 4TB,Storage,8299,6140,3,0.08,108,25,8,DataForge
+ORD-00446,2025-09-20,CUST-0310,Telangana,Online,P006,Vision HD Webcam,Accessories,3299,1850,6,0.0,89,38,10,Vision Labs
+ORD-00664,2025-01-25,CUST-0238,Telangana,Retail,P008,CoreX 32GB RAM,Components,7499,5580,1,0.1,27,28,10,Silicon Hub
+ORD-00325,2025-01-17,CUST-0035,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,6,0.03,93,38,7,PeriWorks
+ORD-00145,2025-04-11,CUST-0043,Telangana,Retail,P007,CoreX 16GB RAM,Components,4199,3120,3,0.08,26,28,13,Silicon Hub
+ORD-00204,2025-03-07,CUST-0048,Karnataka,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,4,0.08,32,38,8,PeriWorks
+ORD-00212,2025-01-15,CUST-0172,Telangana,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.12,59,28,5,Silicon Hub
+ORD-00069,2025-11-29,CUST-0132,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,2,0.08,50,18,5,Nova Systems
+ORD-00318,2025-04-25,CUST-0277,Karnataka,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,6,0.1,28,28,7,Silicon Hub
+ORD-00445,2025-09-09,CUST-0135,Telangana,Retail,P004,Fusion Mouse,Accessories,1299,610,4,0.03,80,38,8,PeriWorks
+ORD-00542,2025-07-10,CUST-0201,Kerala,Retail,P001,ApexBook 14,Laptops,64999,51200,1,0.0,123,18,11,Nova Systems
+ORD-00087,2025-05-31,CUST-0282,Kerala,Online,P002,ApexBook Pro,Laptops,84999,66800,2,0.05,118,18,7,Nova Systems
+ORD-00138,2025-07-29,CUST-0150,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,1,0.03,54,38,4,PeriWorks
+ORD-00098,2025-11-23,CUST-0237,Tamil Nadu,Retail,P011,Swift SSD 2TB,Storage,11999,8820,5,0.08,69,25,4,DataForge
+ORD-00147,2025-07-17,CUST-0126,Karnataka,Retail,P008,CoreX 32GB RAM,Components,7499,5580,5,0.05,68,28,9,Silicon Hub
+ORD-00066,2025-10-28,CUST-0224,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,6,0.1,96,22,4,NetAxis
+ORD-00571,2025-09-15,CUST-0165,Karnataka,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,4,0.1,41,28,12,Silicon Hub
+ORD-00244,2025-03-11,CUST-0063,Telangana,Online,P005,TypePro Keyboard,Accessories,2499,1320,2,0.0,22,38,3,PeriWorks
+ORD-00611,2025-02-05,CUST-0068,Tamil Nadu,Retail,P010,Swift SSD 1TB,Storage,6999,4970,4,0.05,97,25,5,DataForge
+ORD-00121,2025-08-31,CUST-0165,Tamil Nadu,Retail,P012,Vault HDD 4TB,Storage,8299,6140,2,0.0,121,25,7,DataForge
+ORD-00214,2025-11-15,CUST-0050,Telangana,Online,P002,ApexBook Pro,Laptops,84999,66800,3,0.05,107,18,11,Nova Systems
+ORD-00339,2025-03-06,CUST-0034,Karnataka,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,5,0.12,22,28,6,Silicon Hub
+ORD-00094,2025-12-27,CUST-0093,Kerala,Retail,P015,SwitchHub 8P,Networking,3799,2470,1,0.08,103,22,3,NetAxis
+ORD-00277,2025-09-30,CUST-0219,Karnataka,Online,P010,Swift SSD 1TB,Storage,6999,4970,4,0.0,84,25,8,DataForge
+ORD-00340,2025-02-06,CUST-0188,Telangana,Retail,P014,MeshWave Duo,Networking,8999,6290,3,0.0,45,22,14,NetAxis
+ORD-00296,2025-01-08,CUST-0141,Karnataka,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,2,0.08,82,25,9,DataForge
+ORD-00504,2025-03-20,CUST-0010,,Retail,P002,ApexBook Pro,Laptops,84999,66800,1,0.05,90,18,10,Nova Systems
+ORD-00185,2025-01-21,CUST-0193,Tamil Nadu,Online,P001,ApexBook 14,Laptops,64999,51200,3,0.05,33,18,6,Nova Systems
+ORD-00018,2025-09-11,CUST-0187,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,1,0.08,43,28,12,Silicon Hub
+ORD-00636,2025-07-10,CUST-0020,Kerala,Online,P006,Vision HD Webcam,Accessories,3299,1850,1,0.03,47,38,3,Vision Labs
+ORD-00361,2025-04-07,CUST-0246,Kerala,Online,P013,LinkPro Router,Networking,4499,2940,1,0.05,55,22,8,NetAxis
+ORD-00200,2025-04-16,CUST-0311,Karnataka,Online,P011,Swift SSD 2TB,Storage,11999,8820,4,0.1,49,25,14,DataForge
+ORD-00271,2025-01-30,CUST-0317,Tamil Nadu,Corporate,P003,WorkMate 15,Laptops,55999,44200,1,0.0,86,18,11,Orbit Tech
+ORD-00733,2025-06-23,CUST-0242,Karnataka,Retail,P002,ApexBook Pro,Laptops,84999,66800,1,0.0,59,18,6,Nova Systems
+ORD-00224,2025-06-04,CUST-0247,Tamil Nadu,Retail,P014,MeshWave Duo,Networking,8999,6290,2,0.05,64,22,5,NetAxis
+ORD-00079,2025-05-09,CUST-0289,Kerala,Corporate,P004,Fusion Mouse,Accessories,1299,610,3,0.08,75,38,3,PeriWorks
+ORD-00189,2025-08-25,CUST-0063,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,3,0.08,28,38,7,PeriWorks
+ORD-00573,2025-08-22,CUST-0054,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,6,0.12,62,28,14,Silicon Hub
+ORD-00605,2025-03-18,CUST-0062,Tamil Nadu,Corporate,P002,ApexBook Pro,Laptops,84999,66800,2,0.05,75,18,6,Nova Systems
+ORD-00090,2025-05-20,CUST-0062,Telangana,Online,P004,Fusion Mouse,Accessories,1299,610,2,0.0,73,38,8,PeriWorks
+ORD-00451,2025-04-11,CUST-0050,Tamil Nadu,Corporate,P002,ApexBook Pro,Laptops,84999,66800,1,0.0,97,18,14,Nova Systems
+ORD-00294,2025-03-25,CUST-0212,Karnataka,Corporate,P003,WorkMate 15,Laptops,55999,44200,2,0.08,84,18,13,Orbit Tech
+ORD-00128,2025-10-15,CUST-0182,Telangana,Online,P010,Swift SSD 1TB,Storage,6999,4970,5,0.08,27,25,14,DataForge
+ORD-00752,2025-07-20,CUST-0285,Telangana,Online,P012,Vault HDD 4TB,Storage,8299,6140,6,0.03,28,25,5,DataForge
+ORD-00338,2025-12-02,CUST-0084,Karnataka,Online,P014,MeshWave Duo,Networking,8999,6290,1,0.0,48,22,6,NetAxis
+ORD-00536,2025-09-04,CUST-0183,Kerala,Corporate,P013,LinkPro Router,Networking,4499,2940,1,0.0,32,22,12,NetAxis
+ORD-00046,2025-02-25,CUST-0172,Telangana,Online,P011,Swift SSD 2TB,Storage,11999,8820,5,0.05,84,25,12,DataForge
+ORD-00280,2025-10-18,CUST-0023,Karnataka,Corporate,P009,PowerMax 650W,Components,5899,4210,4,0.05,79,28,7,VoltEdge
+ORD-00206,2025-07-13,CUST-0205,Karnataka,Online,P012,Vault HDD 4TB,Storage,8299,6140,1,0.05,112,25,14,DataForge
+ORD-00153,2025-01-01,CUST-0090,Tamil Nadu,Online,P009,PowerMax 650W,Components,5899,4210,3,0.12,27,28,6,VoltEdge
+ORD-00581,2025-12-11,CUST-0308,Tamil Nadu,Online,P008,CoreX 32GB RAM,Components,7499,5580,2,0.0,60,28,3,Silicon Hub
+ORD-00471,2025-10-16,CUST-0102,Telangana,Corporate,P004,Fusion Mouse,Accessories,1299,610,3,0.05,66,38,3,PeriWorks
+ORD-00297,2025-02-12,CUST-0199,Tamil Nadu,Retail,P010,Swift SSD 1TB,Storage,6999,4970,5,0.05,77,25,10,DataForge
+ORD-00527,2025-04-12,CUST-0317,Tamil Nadu,Retail,P015,SwitchHub 8P,Networking,3799,2470,5,0.05,76,22,6,NetAxis
+ORD-00589,2025-01-17,CUST-0255,Kerala,Online,P010,Swift SSD 1TB,Storage,6999,4970,5,0.03,19,25,9,DataForge
+ORD-00460,2025-09-22,CUST-0068,Tamil Nadu,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,1,0.12,60,28,10,Silicon Hub
+ORD-00157,2025-08-02,CUST-0056,Telangana,Retail,P015,SwitchHub 8P,Networking,3799,2470,5,0.08,89,22,6,NetAxis
+ORD-00071,2025-08-22,CUST-0083,Telangana,Retail,P005,TypePro Keyboard,Accessories,2499,1320,6,0.08,70,38,10,PeriWorks
+ORD-00596,2025-07-06,CUST-0073,Telangana,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,6,0.12,11,25,3,DataForge
+ORD-00473,2025-02-16,CUST-0097,Kerala,Retail,P004,Fusion Mouse,Accessories,1299,610,2,0.08,64,38,12,PeriWorks
+ORD-00282,2025-06-24,CUST-0247,Tamil Nadu,Online,P001,ApexBook 14,Laptops,64999,51200,1,0.08,24,18,14,Nova Systems
+ORD-00260,2025-10-18,CUST-0217,Tamil Nadu,Corporate,P004,Fusion Mouse,Accessories,1299,610,2,0.05,11,38,8,PeriWorks
+ORD-00061,2025-06-27,CUST-0165,Kerala,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.03,34,28,14,Silicon Hub
+ORD-00113,2025-05-05,CUST-0074,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,5,0.05,68,38,7,PeriWorks
+ORD-00739,2025-01-07,CUST-0231,Karnataka,Online,P006,Vision HD Webcam,Accessories,3299,1850,6,0.03,9,38,9,Vision Labs
+ORD-00716,2025-06-15,CUST-0301,Telangana,Retail,P009,PowerMax 650W,Components,5899,4210,1,0.08,39,28,7,VoltEdge
+ORD-00267,2025-10-30,CUST-0255,Tamil Nadu,Corporate,P008,CoreX 32GB RAM,Components,7499,5580,2,0.03,52,28,5,Silicon Hub
+ORD-00721,2025-07-12,CUST-0168,Telangana,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.08,27,38,12,Vision Labs
+ORD-00105,2025-05-22,CUST-0284,Kerala,Online,P009,PowerMax 650W,Components,5899,4210,3,0.05,39,28,14,VoltEdge
+ORD-00181,2025-03-27,CUST-0241,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,4,0.0,35,38,4,PeriWorks
+ORD-00161,2025-04-12,CUST-0056,Tamil Nadu,Retail,P013,LinkPro Router,Networking,4499,2940,5,0.08,86,22,4,NetAxis
+ORD-00006,2025-11-14,CUST-0225,Kerala,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,4,0.03,46,28,13,Silicon Hub
+ORD-00691,2025-09-07,CUST-0148,Tamil Nadu,Online,P007,CoreX 16GB RAM,Components,4199,3120,5,0.0,107,28,13,Silicon Hub
+ORD-00539,2025-12-28,CUST-0311,Kerala,Online,P010,Swift SSD 1TB,Storage,6999,4970,2,0.1,27,25,13,DataForge
+ORD-00310,2025-09-21,CUST-0133,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,4,0.0,63,38,3,Vision Labs
+ORD-00601,2025-05-06,CUST-0166,Kerala,Online,P006,Vision HD Webcam,Accessories,3299,1850,3,0.05,64,38,8,Vision Labs
+ORD-00509,2025-10-18,CUST-0033,Tamil Nadu,Retail,P002,ApexBook Pro,Laptops,84999,66800,3,0.0,85,18,14,Nova Systems
+ORD-00184,2025-10-17,CUST-0239,Kerala,Online,P005,TypePro Keyboard,Accessories,2499,1320,4,0.05,36,38,9,PeriWorks
+ORD-00406,2025-11-28,CUST-0296,Kerala,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,6,0.08,64,38,12,PeriWorks
+ORD-00043,2025-04-08,CUST-0206,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,1,0.03,79,38,9,PeriWorks
+ORD-00106,2025-12-02,CUST-0076,Telangana,Online,P005,TypePro Keyboard,Accessories,2499,1320,3,0.03,67,38,14,PeriWorks
+ORD-00073,2025-09-04,CUST-0311,Tamil Nadu,Retail,P006,Vision HD Webcam,Accessories,3299,1850,2,0.05,110,38,7,Vision Labs
+ORD-00062,2025-11-27,CUST-0091,Tamil Nadu,Corporate,P015,SwitchHub 8P,Networking,3799,2470,5,0.1,108,22,3,NetAxis
+ORD-00478,2025-09-23,CUST-0145,Tamil Nadu,Online,P010,Swift SSD 1TB,Storage,6999,4970,1,0.05,47,25,12,DataForge
+ORD-00718,2025-02-01,CUST-0230,Tamil Nadu,Corporate,P003,WorkMate 15,Laptops,55999,44200,1,0.1,49,18,14,Orbit Tech
+ORD-00458,2025-09-02,CUST-0022,Tamil Nadu,Online,P002,ApexBook Pro,Laptops,84999,66800,1,0.03,96,18,14,Nova Systems
+ORD-00431,2025-10-16,CUST-0059,Tamil Nadu,Corporate,P005,TypePro Keyboard,Accessories,2499,1320,5,0.0,59,38,5,PeriWorks
+ORD-00389,2025-12-20,CUST-0056,Tamil Nadu,Retail,P001,ApexBook 14,Laptops,64999,51200,2,0.05,13,18,12,Nova Systems
+ORD-00112,2025-05-09,CUST-0017,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,1,0.0,79,28,13,Silicon Hub
+ORD-00672,2025-01-11,CUST-0249,Tamil Nadu,Online,P013,LinkPro Router,Networking,4499,2940,2,0.05,117,22,6,NetAxis
+ORD-00135,2025-06-15,CUST-0185,Karnataka,Retail,P009,PowerMax 650W,Components,5899,4210,4,0.05,30,28,14,VoltEdge
+ORD-00684,2025-08-24,CUST-0226,Karnataka,Online,P003,WorkMate 15,Laptops,55999,44200,1,0.0,56,18,12,Orbit Tech
+ORD-00232,2025-03-23,CUST-0201,Telangana,Retail,P003,WorkMate 15,Laptops,55999,44200,1,0.08,94,18,9,Orbit Tech
+ORD-00230,2025-05-23,CUST-0213,Telangana,Retail,P009,PowerMax 650W,Components,5899,4210,3,0.08,11,28,10,VoltEdge
+ORD-00613,2025-04-08,CUST-0214,Karnataka,Retail,P005,TypePro Keyboard,Accessories,2499,1320,1,0.0,16,38,4,PeriWorks
+ORD-00167,2025-07-12,CUST-0224,Karnataka,Retail,P011,Swift SSD 2TB,Storage,11999,8820,5,0.05,58,25,5,DataForge
+ORD-00578,2025-07-26,CUST-0072,Karnataka,Corporate,P012,Vault HDD 4TB,Storage,8299,6140,1,0.03,56,25,10,DataForge
+ORD-00706,2025-09-09,CUST-0206,Karnataka,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.1,29,38,14,Vision Labs
+ORD-00520,2025-06-26,CUST-0282,Kerala,Corporate,P014,MeshWave Duo,Networking,8999,6290,4,0.03,123,22,4,NetAxis
+ORD-00150,2025-06-12,CUST-0171,Telangana,Corporate,P007,CoreX 16GB RAM,Components,4199,3120,4,0.0,22,28,12,Silicon Hub
+ORD-00702,2025-11-19,CUST-0099,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,1,0.0,31,38,12,Vision Labs
+ORD-00584,2025-03-06,CUST-0253,Telangana,Corporate,P001,ApexBook 14,Laptops,64999,51200,1,0.08,120,18,10,Nova Systems
+ORD-00088,2025-11-20,CUST-0162,Karnataka,Corporate,P011,Swift SSD 2TB,Storage,11999,8820,3,0.1,74,25,7,DataForge
+ORD-00217,2025-02-22,CUST-0097,Karnataka,Corporate,P014,MeshWave Duo,Networking,8999,6290,6,0.08,66,22,9,NetAxis
+ORD-00009,2025-07-09,CUST-0026,Karnataka,Online,P010,Swift SSD 1TB,Storage,6999,4970,1,0.05,51,25,12,DataForge
+ORD-00382,2025-02-15,CUST-0195,Tamil Nadu,Retail,P012,Vault HDD 4TB,Storage,8299,6140,6,0.12,85,25,14,DataForge
+ORD-00516,2025-08-24,CUST-0041,Tamil Nadu,Online,P006,Vision HD Webcam,Accessories,3299,1850,2,0.05,74,38,6,Vision Labs
+ORD-00403,2025-06-20,CUST-0180,Tamil Nadu,Retail,P008,CoreX 32GB RAM,Components,7499,5580,5,0.03,34,28,14,Silicon Hub
+ORD-00163,2025-04-15,CUST-0021,Telangana,Online,P009,PowerMax 650W,Components,5899,4210,6,0.05,18,28,6,VoltEdge
+ORD-00679,2025-08-27,CUST-0122,Tamil Nadu,Retail,P004,Fusion Mouse,Accessories,1299,610,2,0.0,36,38,6,PeriWorks
+ORD-00615,2025-03-04,CUST-0078,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,2,0.0,19,28,10,Silicon Hub
+ORD-00510,2025-11-05,CUST-0065,Tamil Nadu,Corporate,P010,Swift SSD 1TB,Storage,6999,4970,3,0.05,32,25,13,DataForge
+ORD-00582,2025-01-10,CUST-0033,Karnataka,Online,P005,TypePro Keyboard,Accessories,2499,1320,2,0.0,27,38,9,PeriWorks
+ORD-00125,2025-12-02,CUST-0133,Karnataka,Retail,P003,WorkMate 15,Laptops,55999,44200,2,0.1,102,18,9,Orbit Tech
+ORD-00372,2025-02-09,CUST-0289,Tamil Nadu,Online,P011,Swift SSD 2TB,Storage,11999,8820,1,0.08,113,25,13,DataForge
+ORD-00104,2025-02-25,CUST-0117,Tamil Nadu,Retail,P007,CoreX 16GB RAM,Components,4199,3120,1,0.0,29,28,6,Silicon Hub
+ORD-00379,2025-05-20,CUST-0268,Kerala,Online,P009,PowerMax 650W,Components,5899,4210,4,0.05,46,28,13,VoltEdge
+ORD-00375,2025-08-06,CUST-0269,Tamil Nadu,Online,P004,Fusion Mouse,Accessories,1299,610,1,0.05,101,38,9,PeriWorks
+ORD-00608,2025-02-23,CUST-0317,Tamil Nadu,Retail,P005,TypePro Keyboard,Accessories,2499,1320,3,0.08,17,38,6,PeriWorks

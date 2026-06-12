@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive sales and inventory analytics dashboard.">
+  <title>Sales & Inventory Analytics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Portfolio Analytics Project</p>
+        <h1>Sales & Inventory Performance</h1>
+        <p class="subtitle">Revenue, profitability, product demand, and stock health across 768 validated transactions.</p>
+      </div>
+      <div class="status"><span></span> 2025 Full Year</div>
+    </header>
+
+    <section class="filters" aria-label="Dashboard filters">
+      <label>Region<select id="regionFilter"></select></label>
+      <label>Category<select id="categoryFilter"></select></label>
+      <label>Channel<select id="channelFilter"></select></label>
+      <button id="resetFilters" type="button">Reset filters</button>
+    </section>
+
+    <section class="metrics" aria-label="Key performance indicators">
+      <article><p>Revenue</p><strong id="revenueMetric">-</strong><small id="revenueSub">-</small></article>
+      <article><p>Profit</p><strong id="profitMetric">-</strong><small id="profitSub">-</small></article>
+      <article><p>Units Sold</p><strong id="unitsMetric">-</strong><small id="ordersSub">-</small></article>
+      <article><p>Avg. Order Value</p><strong id="aovMetric">-</strong><small id="aovSub">-</small></article>
+    </section>
+
+    <section class="grid">
+      <article class="panel trend-panel">
+        <div class="panel-title">
+          <div><p class="eyebrow">Performance trend</p><h2>Monthly Revenue & Profit</h2></div>
+          <div class="legend"><span class="revenue-dot"></span>Revenue <span class="profit-dot"></span>Profit</div>
+        </div>
+        <canvas id="trendChart" width="900" height="330" aria-label="Monthly revenue and profit chart"></canvas>
+      </article>
+
+      <article class="panel">
+        <div class="panel-title"><div><p class="eyebrow">Sales mix</p><h2>Revenue by Category</h2></div></div>
+        <div id="categoryBars" class="bars"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-title"><div><p class="eyebrow">Product ranking</p><h2>Top Products</h2></div></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Product</th><th>Revenue</th><th>Margin</th></tr></thead>
+            <tbody id="productTable"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-title"><div><p class="eyebrow">Stock monitoring</p><h2>Inventory Alerts</h2></div><span id="alertCount" class="badge">0 alerts</span></div>
+        <div id="inventoryAlerts" class="alerts"></div>
+      </article>
+    </section>
+
+    <footer>Built with Python, SQL, Power BI modeling, DAX, and vanilla JavaScript.</footer>
+  </main>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
